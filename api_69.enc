@@ -1,0 +1,7322 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdint.h>
+
+#define VERSION 2
+#define BUFFER_SIZE 331
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} PB02bPoD_ctx_t;
+
+void init_ctx(PB02bPoD_ctx_t *ctx) {
+    ctx->id = 3814;
+    ctx->coefficient = 5.1;
+    ctx->flags = 191;
+}
+
+int compute_yGrNRxL(int input) {
+    int result = input * 23;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} h1Kf4Y31_ctx_t;
+
+void init_ctx(h1Kf4Y31_ctx_t *ctx) {
+    ctx->id = 6957;
+    ctx->coefficient = 0.6;
+    ctx->flags = 229;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} eehLDcGt_ctx_t;
+
+void init_ctx(eehLDcGt_ctx_t *ctx) {
+    ctx->id = 9848;
+    ctx->coefficient = 7.6;
+    ctx->flags = 241;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} gyKMlbzD_ctx_t;
+
+void init_ctx(gyKMlbzD_ctx_t *ctx) {
+    ctx->id = 7178;
+    ctx->coefficient = 4.7;
+    ctx->flags = 131;
+}
+
+int compute_pnGRGQ5(int input) {
+    int result = input * 28;
+    for(int i = 0; i < 10; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} ZLUD4rj3_ctx_t;
+
+void init_ctx(ZLUD4rj3_ctx_t *ctx) {
+    ctx->id = 1284;
+    ctx->coefficient = 0.2;
+    ctx->flags = 100;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} plbMMXwZ_ctx_t;
+
+void init_ctx(plbMMXwZ_ctx_t *ctx) {
+    ctx->id = 3320;
+    ctx->coefficient = 3.3;
+    ctx->flags = 208;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} B5MX2Boh_ctx_t;
+
+void init_ctx(B5MX2Boh_ctx_t *ctx) {
+    ctx->id = 2255;
+    ctx->coefficient = 9.2;
+    ctx->flags = 25;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} vk76k1LJ_ctx_t;
+
+void init_ctx(vk76k1LJ_ctx_t *ctx) {
+    ctx->id = 9316;
+    ctx->coefficient = 6.2;
+    ctx->flags = 148;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} BKEKcpt4_ctx_t;
+
+void init_ctx(BKEKcpt4_ctx_t *ctx) {
+    ctx->id = 9584;
+    ctx->coefficient = 9.9;
+    ctx->flags = 12;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} rrGeMTBA_ctx_t;
+
+void init_ctx(rrGeMTBA_ctx_t *ctx) {
+    ctx->id = 7173;
+    ctx->coefficient = 0.2;
+    ctx->flags = 188;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[60];
+    double coefficient;
+    uint8_t flags;
+} fuu93vfG_ctx_t;
+
+void init_ctx(fuu93vfG_ctx_t *ctx) {
+    ctx->id = 8143;
+    ctx->coefficient = 8.0;
+    ctx->flags = 9;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} anzGBTeJ_ctx_t;
+
+void init_ctx(anzGBTeJ_ctx_t *ctx) {
+    ctx->id = 1596;
+    ctx->coefficient = 7.2;
+    ctx->flags = 14;
+}
+
+int compute_4jIrDZr(int input) {
+    int result = input * 59;
+    for(int i = 0; i < 7; i++) result += (i * 5);
+    return result;
+}
+
+int compute_tGctWuw(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 4; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[82];
+    double coefficient;
+    uint8_t flags;
+} 762yuZVZ_ctx_t;
+
+void init_ctx(762yuZVZ_ctx_t *ctx) {
+    ctx->id = 7400;
+    ctx->coefficient = 5.8;
+    ctx->flags = 10;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} IZKk9UsN_ctx_t;
+
+void init_ctx(IZKk9UsN_ctx_t *ctx) {
+    ctx->id = 6353;
+    ctx->coefficient = 8.9;
+    ctx->flags = 48;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} HCchjJxz_ctx_t;
+
+void init_ctx(HCchjJxz_ctx_t *ctx) {
+    ctx->id = 2858;
+    ctx->coefficient = 0.5;
+    ctx->flags = 118;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} IZlbEIZk_ctx_t;
+
+void init_ctx(IZlbEIZk_ctx_t *ctx) {
+    ctx->id = 4289;
+    ctx->coefficient = 9.0;
+    ctx->flags = 56;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} IgJmpzRN_ctx_t;
+
+void init_ctx(IgJmpzRN_ctx_t *ctx) {
+    ctx->id = 8216;
+    ctx->coefficient = 1.0;
+    ctx->flags = 210;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} 7c5di7xU_ctx_t;
+
+void init_ctx(7c5di7xU_ctx_t *ctx) {
+    ctx->id = 5189;
+    ctx->coefficient = 6.5;
+    ctx->flags = 133;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} azjr52wk_ctx_t;
+
+void init_ctx(azjr52wk_ctx_t *ctx) {
+    ctx->id = 8916;
+    ctx->coefficient = 1.3;
+    ctx->flags = 78;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} N12dQ1Ps_ctx_t;
+
+void init_ctx(N12dQ1Ps_ctx_t *ctx) {
+    ctx->id = 1987;
+    ctx->coefficient = 8.9;
+    ctx->flags = 64;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} 8DZXN6Ap_ctx_t;
+
+void init_ctx(8DZXN6Ap_ctx_t *ctx) {
+    ctx->id = 5339;
+    ctx->coefficient = 9.1;
+    ctx->flags = 232;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} TZyN8d6Y_ctx_t;
+
+void init_ctx(TZyN8d6Y_ctx_t *ctx) {
+    ctx->id = 9036;
+    ctx->coefficient = 6.6;
+    ctx->flags = 56;
+}
+
+int compute_jxbxjGw(int input) {
+    int result = input * 64;
+    for(int i = 0; i < 9; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} VA3hcC4h_ctx_t;
+
+void init_ctx(VA3hcC4h_ctx_t *ctx) {
+    ctx->id = 5947;
+    ctx->coefficient = 6.1;
+    ctx->flags = 177;
+}
+
+int compute_H7pQo8L(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 8; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} MRfDioI4_ctx_t;
+
+void init_ctx(MRfDioI4_ctx_t *ctx) {
+    ctx->id = 1381;
+    ctx->coefficient = 2.1;
+    ctx->flags = 36;
+}
+
+int compute_0EM7wcV(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} y5Ma4NTd_ctx_t;
+
+void init_ctx(y5Ma4NTd_ctx_t *ctx) {
+    ctx->id = 5097;
+    ctx->coefficient = 4.4;
+    ctx->flags = 1;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} vfcddd1Q_ctx_t;
+
+void init_ctx(vfcddd1Q_ctx_t *ctx) {
+    ctx->id = 1108;
+    ctx->coefficient = 7.1;
+    ctx->flags = 250;
+}
+
+int compute_4Gfajt7(int input) {
+    int result = input * 42;
+    for(int i = 0; i < 16; i++) result += (i * 3);
+    return result;
+}
+
+int compute_seG2LnG(int input) {
+    int result = input * 22;
+    for(int i = 0; i < 11; i++) result += (i * 1);
+    return result;
+}
+
+int compute_RB3R9FU(int input) {
+    int result = input * 19;
+    for(int i = 0; i < 3; i++) result += (i * 3);
+    return result;
+}
+
+int compute_Vu8rItT(int input) {
+    int result = input * 22;
+    for(int i = 0; i < 16; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} l20LWBVv_ctx_t;
+
+void init_ctx(l20LWBVv_ctx_t *ctx) {
+    ctx->id = 5580;
+    ctx->coefficient = 0.1;
+    ctx->flags = 86;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} 6oZ6a06a_ctx_t;
+
+void init_ctx(6oZ6a06a_ctx_t *ctx) {
+    ctx->id = 3811;
+    ctx->coefficient = 5.4;
+    ctx->flags = 76;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} yjRVZRXQ_ctx_t;
+
+void init_ctx(yjRVZRXQ_ctx_t *ctx) {
+    ctx->id = 9919;
+    ctx->coefficient = 7.2;
+    ctx->flags = 173;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} C4nYzFkr_ctx_t;
+
+void init_ctx(C4nYzFkr_ctx_t *ctx) {
+    ctx->id = 4148;
+    ctx->coefficient = 5.1;
+    ctx->flags = 168;
+}
+
+int compute_HxdLaXm(int input) {
+    int result = input * 9;
+    for(int i = 0; i < 5; i++) result += (i * 2);
+    return result;
+}
+
+int compute_4YueIOF(int input) {
+    int result = input * 55;
+    for(int i = 0; i < 18; i++) result += (i * 4);
+    return result;
+}
+
+int compute_Ct6xhXd(int input) {
+    int result = input * 31;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} kUvp6XZ2_ctx_t;
+
+void init_ctx(kUvp6XZ2_ctx_t *ctx) {
+    ctx->id = 1680;
+    ctx->coefficient = 2.5;
+    ctx->flags = 107;
+}
+
+int compute_2ggLIy1(int input) {
+    int result = input * 35;
+    for(int i = 0; i < 7; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} ao07tqnH_ctx_t;
+
+void init_ctx(ao07tqnH_ctx_t *ctx) {
+    ctx->id = 1485;
+    ctx->coefficient = 7.4;
+    ctx->flags = 8;
+}
+
+int compute_T54vy2S(int input) {
+    int result = input * 22;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} 46KPJwUC_ctx_t;
+
+void init_ctx(46KPJwUC_ctx_t *ctx) {
+    ctx->id = 3346;
+    ctx->coefficient = 4.7;
+    ctx->flags = 161;
+}
+
+int compute_Uc4gDYd(int input) {
+    int result = input * 51;
+    for(int i = 0; i < 9; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} UahQEmic_ctx_t;
+
+void init_ctx(UahQEmic_ctx_t *ctx) {
+    ctx->id = 4131;
+    ctx->coefficient = 8.6;
+    ctx->flags = 171;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[95];
+    double coefficient;
+    uint8_t flags;
+} Tr3EjmDs_ctx_t;
+
+void init_ctx(Tr3EjmDs_ctx_t *ctx) {
+    ctx->id = 7588;
+    ctx->coefficient = 7.3;
+    ctx->flags = 134;
+}
+
+int compute_9uQ2tYJ(int input) {
+    int result = input * 57;
+    for(int i = 0; i < 8; i++) result += (i * 1);
+    return result;
+}
+
+int compute_OkOs6Bc(int input) {
+    int result = input * 52;
+    for(int i = 0; i < 17; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} rMMrfGpq_ctx_t;
+
+void init_ctx(rMMrfGpq_ctx_t *ctx) {
+    ctx->id = 4548;
+    ctx->coefficient = 8.3;
+    ctx->flags = 84;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} 5BTl2Igs_ctx_t;
+
+void init_ctx(5BTl2Igs_ctx_t *ctx) {
+    ctx->id = 6342;
+    ctx->coefficient = 7.5;
+    ctx->flags = 178;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} o1UwElv6_ctx_t;
+
+void init_ctx(o1UwElv6_ctx_t *ctx) {
+    ctx->id = 6405;
+    ctx->coefficient = 2.9;
+    ctx->flags = 213;
+}
+
+int compute_5r8v7WQ(int input) {
+    int result = input * 43;
+    for(int i = 0; i < 14; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} qDIzUdeN_ctx_t;
+
+void init_ctx(qDIzUdeN_ctx_t *ctx) {
+    ctx->id = 5337;
+    ctx->coefficient = 5.4;
+    ctx->flags = 148;
+}
+
+int compute_E1IDkEH(int input) {
+    int result = input * 69;
+    for(int i = 0; i < 11; i++) result += (i * 4);
+    return result;
+}
+
+int compute_euXAmAX(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 9; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} AjKT8LTN_ctx_t;
+
+void init_ctx(AjKT8LTN_ctx_t *ctx) {
+    ctx->id = 6183;
+    ctx->coefficient = 8.3;
+    ctx->flags = 40;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} sT1gQlqK_ctx_t;
+
+void init_ctx(sT1gQlqK_ctx_t *ctx) {
+    ctx->id = 7250;
+    ctx->coefficient = 7.3;
+    ctx->flags = 78;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[47];
+    double coefficient;
+    uint8_t flags;
+} jsNWdOCG_ctx_t;
+
+void init_ctx(jsNWdOCG_ctx_t *ctx) {
+    ctx->id = 6819;
+    ctx->coefficient = 7.6;
+    ctx->flags = 36;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} UFKOVSkK_ctx_t;
+
+void init_ctx(UFKOVSkK_ctx_t *ctx) {
+    ctx->id = 9024;
+    ctx->coefficient = 5.1;
+    ctx->flags = 115;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} VxvPfFDL_ctx_t;
+
+void init_ctx(VxvPfFDL_ctx_t *ctx) {
+    ctx->id = 5479;
+    ctx->coefficient = 4.0;
+    ctx->flags = 239;
+}
+
+int compute_PqZmFSU(int input) {
+    int result = input * 49;
+    for(int i = 0; i < 3; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[86];
+    double coefficient;
+    uint8_t flags;
+} UHonE1SM_ctx_t;
+
+void init_ctx(UHonE1SM_ctx_t *ctx) {
+    ctx->id = 4186;
+    ctx->coefficient = 1.0;
+    ctx->flags = 208;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} ORNg5Jkq_ctx_t;
+
+void init_ctx(ORNg5Jkq_ctx_t *ctx) {
+    ctx->id = 7237;
+    ctx->coefficient = 9.5;
+    ctx->flags = 206;
+}
+
+int compute_0f6rDcl(int input) {
+    int result = input * 16;
+    for(int i = 0; i < 16; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} Y8yzxTBd_ctx_t;
+
+void init_ctx(Y8yzxTBd_ctx_t *ctx) {
+    ctx->id = 3013;
+    ctx->coefficient = 7.1;
+    ctx->flags = 226;
+}
+
+int compute_atsf0f4(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 13; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} FSQ55ffe_ctx_t;
+
+void init_ctx(FSQ55ffe_ctx_t *ctx) {
+    ctx->id = 4766;
+    ctx->coefficient = 6.0;
+    ctx->flags = 66;
+}
+
+int compute_BqyAEQC(int input) {
+    int result = input * 49;
+    for(int i = 0; i < 6; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[37];
+    double coefficient;
+    uint8_t flags;
+} Q6J2PNSZ_ctx_t;
+
+void init_ctx(Q6J2PNSZ_ctx_t *ctx) {
+    ctx->id = 9364;
+    ctx->coefficient = 7.3;
+    ctx->flags = 75;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} U6rSMAho_ctx_t;
+
+void init_ctx(U6rSMAho_ctx_t *ctx) {
+    ctx->id = 2573;
+    ctx->coefficient = 9.1;
+    ctx->flags = 28;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} llnZ2xh5_ctx_t;
+
+void init_ctx(llnZ2xh5_ctx_t *ctx) {
+    ctx->id = 1904;
+    ctx->coefficient = 6.1;
+    ctx->flags = 133;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} BulCOvpV_ctx_t;
+
+void init_ctx(BulCOvpV_ctx_t *ctx) {
+    ctx->id = 6613;
+    ctx->coefficient = 5.0;
+    ctx->flags = 126;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} zjH2hV4H_ctx_t;
+
+void init_ctx(zjH2hV4H_ctx_t *ctx) {
+    ctx->id = 5133;
+    ctx->coefficient = 6.2;
+    ctx->flags = 203;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} z0YPjT9Z_ctx_t;
+
+void init_ctx(z0YPjT9Z_ctx_t *ctx) {
+    ctx->id = 6385;
+    ctx->coefficient = 0.9;
+    ctx->flags = 102;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} bwPOvCEK_ctx_t;
+
+void init_ctx(bwPOvCEK_ctx_t *ctx) {
+    ctx->id = 5126;
+    ctx->coefficient = 9.3;
+    ctx->flags = 162;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} CbkP4k3Y_ctx_t;
+
+void init_ctx(CbkP4k3Y_ctx_t *ctx) {
+    ctx->id = 6986;
+    ctx->coefficient = 5.0;
+    ctx->flags = 21;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} jd8JG0t9_ctx_t;
+
+void init_ctx(jd8JG0t9_ctx_t *ctx) {
+    ctx->id = 1838;
+    ctx->coefficient = 9.6;
+    ctx->flags = 192;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} JqmGJQgv_ctx_t;
+
+void init_ctx(JqmGJQgv_ctx_t *ctx) {
+    ctx->id = 6233;
+    ctx->coefficient = 2.0;
+    ctx->flags = 80;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} 877ZKRBn_ctx_t;
+
+void init_ctx(877ZKRBn_ctx_t *ctx) {
+    ctx->id = 9779;
+    ctx->coefficient = 6.8;
+    ctx->flags = 63;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} 50C825Se_ctx_t;
+
+void init_ctx(50C825Se_ctx_t *ctx) {
+    ctx->id = 9875;
+    ctx->coefficient = 1.7;
+    ctx->flags = 122;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[92];
+    double coefficient;
+    uint8_t flags;
+} QhJ9Pjfv_ctx_t;
+
+void init_ctx(QhJ9Pjfv_ctx_t *ctx) {
+    ctx->id = 9973;
+    ctx->coefficient = 8.2;
+    ctx->flags = 255;
+}
+
+int compute_iVUWgOn(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 5; i++) result += (i * 3);
+    return result;
+}
+
+int compute_7GIOGBI(int input) {
+    int result = input * 49;
+    for(int i = 0; i < 16; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} zQw4RoM9_ctx_t;
+
+void init_ctx(zQw4RoM9_ctx_t *ctx) {
+    ctx->id = 6346;
+    ctx->coefficient = 7.2;
+    ctx->flags = 120;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} Ch0plAaM_ctx_t;
+
+void init_ctx(Ch0plAaM_ctx_t *ctx) {
+    ctx->id = 2817;
+    ctx->coefficient = 8.0;
+    ctx->flags = 38;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[37];
+    double coefficient;
+    uint8_t flags;
+} OpBaayGW_ctx_t;
+
+void init_ctx(OpBaayGW_ctx_t *ctx) {
+    ctx->id = 7689;
+    ctx->coefficient = 1.9;
+    ctx->flags = 127;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} WaThyybJ_ctx_t;
+
+void init_ctx(WaThyybJ_ctx_t *ctx) {
+    ctx->id = 8137;
+    ctx->coefficient = 0.7;
+    ctx->flags = 204;
+}
+
+int compute_c2XSlWS(int input) {
+    int result = input * 51;
+    for(int i = 0; i < 14; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} Q4VN53AD_ctx_t;
+
+void init_ctx(Q4VN53AD_ctx_t *ctx) {
+    ctx->id = 1855;
+    ctx->coefficient = 3.9;
+    ctx->flags = 148;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} jKwESXht_ctx_t;
+
+void init_ctx(jKwESXht_ctx_t *ctx) {
+    ctx->id = 7261;
+    ctx->coefficient = 9.2;
+    ctx->flags = 206;
+}
+
+int compute_NvzdbGG(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 6; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} BKq6EjfK_ctx_t;
+
+void init_ctx(BKq6EjfK_ctx_t *ctx) {
+    ctx->id = 6642;
+    ctx->coefficient = 0.7;
+    ctx->flags = 87;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} Iwx9vMml_ctx_t;
+
+void init_ctx(Iwx9vMml_ctx_t *ctx) {
+    ctx->id = 1129;
+    ctx->coefficient = 9.8;
+    ctx->flags = 209;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} AqIjVzXJ_ctx_t;
+
+void init_ctx(AqIjVzXJ_ctx_t *ctx) {
+    ctx->id = 7656;
+    ctx->coefficient = 2.1;
+    ctx->flags = 220;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} owVxrGd4_ctx_t;
+
+void init_ctx(owVxrGd4_ctx_t *ctx) {
+    ctx->id = 3482;
+    ctx->coefficient = 6.0;
+    ctx->flags = 29;
+}
+
+int compute_MMejw8c(int input) {
+    int result = input * 43;
+    for(int i = 0; i < 10; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} MKuBUlBO_ctx_t;
+
+void init_ctx(MKuBUlBO_ctx_t *ctx) {
+    ctx->id = 3074;
+    ctx->coefficient = 9.5;
+    ctx->flags = 13;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} ILliyB8f_ctx_t;
+
+void init_ctx(ILliyB8f_ctx_t *ctx) {
+    ctx->id = 4639;
+    ctx->coefficient = 4.2;
+    ctx->flags = 143;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} BAIdmSzM_ctx_t;
+
+void init_ctx(BAIdmSzM_ctx_t *ctx) {
+    ctx->id = 7141;
+    ctx->coefficient = 10.0;
+    ctx->flags = 2;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} anH7q0zC_ctx_t;
+
+void init_ctx(anH7q0zC_ctx_t *ctx) {
+    ctx->id = 4599;
+    ctx->coefficient = 9.4;
+    ctx->flags = 35;
+}
+
+int compute_jznlPMf(int input) {
+    int result = input * 13;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} 6Bv9n9d8_ctx_t;
+
+void init_ctx(6Bv9n9d8_ctx_t *ctx) {
+    ctx->id = 4128;
+    ctx->coefficient = 9.2;
+    ctx->flags = 173;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[47];
+    double coefficient;
+    uint8_t flags;
+} TlhLgVCt_ctx_t;
+
+void init_ctx(TlhLgVCt_ctx_t *ctx) {
+    ctx->id = 6855;
+    ctx->coefficient = 10.0;
+    ctx->flags = 247;
+}
+
+int compute_5muEBXJ(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 6; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} hxs19JEp_ctx_t;
+
+void init_ctx(hxs19JEp_ctx_t *ctx) {
+    ctx->id = 8980;
+    ctx->coefficient = 5.2;
+    ctx->flags = 189;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} 94mqbPTh_ctx_t;
+
+void init_ctx(94mqbPTh_ctx_t *ctx) {
+    ctx->id = 9603;
+    ctx->coefficient = 8.2;
+    ctx->flags = 241;
+}
+
+int compute_Y0Md93w(int input) {
+    int result = input * 17;
+    for(int i = 0; i < 14; i++) result += (i * 2);
+    return result;
+}
+
+int compute_grqakJw(int input) {
+    int result = input * 69;
+    for(int i = 0; i < 14; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} re2NhMUU_ctx_t;
+
+void init_ctx(re2NhMUU_ctx_t *ctx) {
+    ctx->id = 5872;
+    ctx->coefficient = 4.9;
+    ctx->flags = 138;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} FapG7kv8_ctx_t;
+
+void init_ctx(FapG7kv8_ctx_t *ctx) {
+    ctx->id = 5604;
+    ctx->coefficient = 7.6;
+    ctx->flags = 93;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} Cxo6k9nU_ctx_t;
+
+void init_ctx(Cxo6k9nU_ctx_t *ctx) {
+    ctx->id = 5191;
+    ctx->coefficient = 2.7;
+    ctx->flags = 224;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} goCIW1BN_ctx_t;
+
+void init_ctx(goCIW1BN_ctx_t *ctx) {
+    ctx->id = 5899;
+    ctx->coefficient = 6.9;
+    ctx->flags = 221;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} keYjqDbt_ctx_t;
+
+void init_ctx(keYjqDbt_ctx_t *ctx) {
+    ctx->id = 1110;
+    ctx->coefficient = 5.2;
+    ctx->flags = 217;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} 9l6gYrYf_ctx_t;
+
+void init_ctx(9l6gYrYf_ctx_t *ctx) {
+    ctx->id = 7562;
+    ctx->coefficient = 2.9;
+    ctx->flags = 111;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} myI914pA_ctx_t;
+
+void init_ctx(myI914pA_ctx_t *ctx) {
+    ctx->id = 8537;
+    ctx->coefficient = 0.8;
+    ctx->flags = 252;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} hawuYkMk_ctx_t;
+
+void init_ctx(hawuYkMk_ctx_t *ctx) {
+    ctx->id = 8342;
+    ctx->coefficient = 4.4;
+    ctx->flags = 230;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[37];
+    double coefficient;
+    uint8_t flags;
+} aD5u7ELO_ctx_t;
+
+void init_ctx(aD5u7ELO_ctx_t *ctx) {
+    ctx->id = 7641;
+    ctx->coefficient = 5.6;
+    ctx->flags = 189;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} pVR6xexb_ctx_t;
+
+void init_ctx(pVR6xexb_ctx_t *ctx) {
+    ctx->id = 5281;
+    ctx->coefficient = 3.5;
+    ctx->flags = 189;
+}
+
+int compute_LJSjdiA(int input) {
+    int result = input * 57;
+    for(int i = 0; i < 3; i++) result += (i * 1);
+    return result;
+}
+
+int compute_C8UGWEN(int input) {
+    int result = input * 2;
+    for(int i = 0; i < 9; i++) result += (i * 4);
+    return result;
+}
+
+int compute_7YwpngQ(int input) {
+    int result = input * 23;
+    for(int i = 0; i < 9; i++) result += (i * 3);
+    return result;
+}
+
+int compute_infcqxQ(int input) {
+    int result = input * 39;
+    for(int i = 0; i < 9; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} D4jSGOi2_ctx_t;
+
+void init_ctx(D4jSGOi2_ctx_t *ctx) {
+    ctx->id = 1177;
+    ctx->coefficient = 9.7;
+    ctx->flags = 29;
+}
+
+int compute_HQIB7jt(int input) {
+    int result = input * 30;
+    for(int i = 0; i < 4; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} bTtkgrki_ctx_t;
+
+void init_ctx(bTtkgrki_ctx_t *ctx) {
+    ctx->id = 9568;
+    ctx->coefficient = 2.4;
+    ctx->flags = 225;
+}
+
+int compute_Fc2MH9A(int input) {
+    int result = input * 42;
+    for(int i = 0; i < 10; i++) result += (i * 2);
+    return result;
+}
+
+int compute_8URvSEq(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 12; i++) result += (i * 3);
+    return result;
+}
+
+int compute_he0M33k(int input) {
+    int result = input * 34;
+    for(int i = 0; i < 6; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} Rh75oebz_ctx_t;
+
+void init_ctx(Rh75oebz_ctx_t *ctx) {
+    ctx->id = 1998;
+    ctx->coefficient = 0.5;
+    ctx->flags = 75;
+}
+
+int compute_zOWmt5R(int input) {
+    int result = input * 39;
+    for(int i = 0; i < 4; i++) result += (i * 2);
+    return result;
+}
+
+int compute_qEDd92f(int input) {
+    int result = input * 55;
+    for(int i = 0; i < 13; i++) result += (i * 1);
+    return result;
+}
+
+int compute_mS9aarJ(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 12; i++) result += (i * 2);
+    return result;
+}
+
+int compute_hic2OaH(int input) {
+    int result = input * 40;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+int compute_XqrTewW(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 9; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[35];
+    double coefficient;
+    uint8_t flags;
+} JwNcH8if_ctx_t;
+
+void init_ctx(JwNcH8if_ctx_t *ctx) {
+    ctx->id = 7530;
+    ctx->coefficient = 1.3;
+    ctx->flags = 169;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[55];
+    double coefficient;
+    uint8_t flags;
+} QL4ETb51_ctx_t;
+
+void init_ctx(QL4ETb51_ctx_t *ctx) {
+    ctx->id = 1227;
+    ctx->coefficient = 10.0;
+    ctx->flags = 177;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} OQEu5YuF_ctx_t;
+
+void init_ctx(OQEu5YuF_ctx_t *ctx) {
+    ctx->id = 6082;
+    ctx->coefficient = 7.9;
+    ctx->flags = 33;
+}
+
+int compute_RY2buF0(int input) {
+    int result = input * 36;
+    for(int i = 0; i < 17; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} XkopgRis_ctx_t;
+
+void init_ctx(XkopgRis_ctx_t *ctx) {
+    ctx->id = 6650;
+    ctx->coefficient = 1.1;
+    ctx->flags = 71;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} ZCHURztf_ctx_t;
+
+void init_ctx(ZCHURztf_ctx_t *ctx) {
+    ctx->id = 3523;
+    ctx->coefficient = 7.6;
+    ctx->flags = 126;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} hcy6jlaL_ctx_t;
+
+void init_ctx(hcy6jlaL_ctx_t *ctx) {
+    ctx->id = 6965;
+    ctx->coefficient = 0.2;
+    ctx->flags = 51;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} KTaAQVkm_ctx_t;
+
+void init_ctx(KTaAQVkm_ctx_t *ctx) {
+    ctx->id = 5501;
+    ctx->coefficient = 9.6;
+    ctx->flags = 49;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} 4uub1RUJ_ctx_t;
+
+void init_ctx(4uub1RUJ_ctx_t *ctx) {
+    ctx->id = 5726;
+    ctx->coefficient = 2.5;
+    ctx->flags = 171;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} 1XtJavhp_ctx_t;
+
+void init_ctx(1XtJavhp_ctx_t *ctx) {
+    ctx->id = 5345;
+    ctx->coefficient = 9.5;
+    ctx->flags = 149;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} oXpxkvRr_ctx_t;
+
+void init_ctx(oXpxkvRr_ctx_t *ctx) {
+    ctx->id = 8125;
+    ctx->coefficient = 9.3;
+    ctx->flags = 134;
+}
+
+int compute_qEiEdSe(int input) {
+    int result = input * 18;
+    for(int i = 0; i < 7; i++) result += (i * 1);
+    return result;
+}
+
+int compute_RUqpniT(int input) {
+    int result = input * 42;
+    for(int i = 0; i < 14; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} OpMmm4jW_ctx_t;
+
+void init_ctx(OpMmm4jW_ctx_t *ctx) {
+    ctx->id = 1352;
+    ctx->coefficient = 8.1;
+    ctx->flags = 26;
+}
+
+int compute_BZXxHP4(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 10; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} SbbkLT33_ctx_t;
+
+void init_ctx(SbbkLT33_ctx_t *ctx) {
+    ctx->id = 7993;
+    ctx->coefficient = 0.6;
+    ctx->flags = 244;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} c3Njtxxs_ctx_t;
+
+void init_ctx(c3Njtxxs_ctx_t *ctx) {
+    ctx->id = 2686;
+    ctx->coefficient = 6.9;
+    ctx->flags = 175;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} qjqziBZQ_ctx_t;
+
+void init_ctx(qjqziBZQ_ctx_t *ctx) {
+    ctx->id = 1260;
+    ctx->coefficient = 2.8;
+    ctx->flags = 211;
+}
+
+int compute_5wigmg4(int input) {
+    int result = input * 60;
+    for(int i = 0; i < 6; i++) result += (i * 1);
+    return result;
+}
+
+int compute_ONxHnrt(int input) {
+    int result = input * 12;
+    for(int i = 0; i < 10; i++) result += (i * 3);
+    return result;
+}
+
+int compute_1lXtmGO(int input) {
+    int result = input * 43;
+    for(int i = 0; i < 12; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[86];
+    double coefficient;
+    uint8_t flags;
+} cPmMIFue_ctx_t;
+
+void init_ctx(cPmMIFue_ctx_t *ctx) {
+    ctx->id = 2286;
+    ctx->coefficient = 0.6;
+    ctx->flags = 238;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[95];
+    double coefficient;
+    uint8_t flags;
+} 0FdetrGb_ctx_t;
+
+void init_ctx(0FdetrGb_ctx_t *ctx) {
+    ctx->id = 6183;
+    ctx->coefficient = 3.2;
+    ctx->flags = 65;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} bKDAP7Lx_ctx_t;
+
+void init_ctx(bKDAP7Lx_ctx_t *ctx) {
+    ctx->id = 9490;
+    ctx->coefficient = 6.6;
+    ctx->flags = 58;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} iASRpPMX_ctx_t;
+
+void init_ctx(iASRpPMX_ctx_t *ctx) {
+    ctx->id = 5179;
+    ctx->coefficient = 3.5;
+    ctx->flags = 113;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} gSrzUTFH_ctx_t;
+
+void init_ctx(gSrzUTFH_ctx_t *ctx) {
+    ctx->id = 9572;
+    ctx->coefficient = 2.9;
+    ctx->flags = 173;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} Vnux4uox_ctx_t;
+
+void init_ctx(Vnux4uox_ctx_t *ctx) {
+    ctx->id = 9365;
+    ctx->coefficient = 2.8;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[48];
+    double coefficient;
+    uint8_t flags;
+} n9cGALTy_ctx_t;
+
+void init_ctx(n9cGALTy_ctx_t *ctx) {
+    ctx->id = 4984;
+    ctx->coefficient = 7.2;
+    ctx->flags = 213;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} Vg1pbxjR_ctx_t;
+
+void init_ctx(Vg1pbxjR_ctx_t *ctx) {
+    ctx->id = 5597;
+    ctx->coefficient = 10.0;
+    ctx->flags = 155;
+}
+
+int compute_vfICbcp(int input) {
+    int result = input * 21;
+    for(int i = 0; i < 3; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} 4918imqq_ctx_t;
+
+void init_ctx(4918imqq_ctx_t *ctx) {
+    ctx->id = 1489;
+    ctx->coefficient = 5.5;
+    ctx->flags = 75;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} e0Ulj1U6_ctx_t;
+
+void init_ctx(e0Ulj1U6_ctx_t *ctx) {
+    ctx->id = 4798;
+    ctx->coefficient = 9.1;
+    ctx->flags = 74;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} qOwqWr3Q_ctx_t;
+
+void init_ctx(qOwqWr3Q_ctx_t *ctx) {
+    ctx->id = 3404;
+    ctx->coefficient = 5.5;
+    ctx->flags = 253;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} qUmens5o_ctx_t;
+
+void init_ctx(qUmens5o_ctx_t *ctx) {
+    ctx->id = 3699;
+    ctx->coefficient = 7.6;
+    ctx->flags = 175;
+}
+
+int compute_IdbGCzY(int input) {
+    int result = input * 40;
+    for(int i = 0; i < 11; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} 2wY8f9bt_ctx_t;
+
+void init_ctx(2wY8f9bt_ctx_t *ctx) {
+    ctx->id = 1182;
+    ctx->coefficient = 9.0;
+    ctx->flags = 138;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} 7T1nRsze_ctx_t;
+
+void init_ctx(7T1nRsze_ctx_t *ctx) {
+    ctx->id = 1228;
+    ctx->coefficient = 9.7;
+    ctx->flags = 217;
+}
+
+int compute_FXdisOH(int input) {
+    int result = input * 62;
+    for(int i = 0; i < 5; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} DXPjGb60_ctx_t;
+
+void init_ctx(DXPjGb60_ctx_t *ctx) {
+    ctx->id = 2732;
+    ctx->coefficient = 2.8;
+    ctx->flags = 156;
+}
+
+int compute_LmKp5cA(int input) {
+    int result = input * 34;
+    for(int i = 0; i < 13; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} uzQeu3Xi_ctx_t;
+
+void init_ctx(uzQeu3Xi_ctx_t *ctx) {
+    ctx->id = 9818;
+    ctx->coefficient = 8.8;
+    ctx->flags = 79;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} 9tYhm2PX_ctx_t;
+
+void init_ctx(9tYhm2PX_ctx_t *ctx) {
+    ctx->id = 8623;
+    ctx->coefficient = 9.6;
+    ctx->flags = 102;
+}
+
+int compute_MhSWYXZ(int input) {
+    int result = input * 61;
+    for(int i = 0; i < 4; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} c0p5Lnte_ctx_t;
+
+void init_ctx(c0p5Lnte_ctx_t *ctx) {
+    ctx->id = 5639;
+    ctx->coefficient = 3.9;
+    ctx->flags = 61;
+}
+
+int compute_YDo7qca(int input) {
+    int result = input * 50;
+    for(int i = 0; i < 11; i++) result += (i * 5);
+    return result;
+}
+
+int compute_h3tsF8W(int input) {
+    int result = input * 23;
+    for(int i = 0; i < 6; i++) result += (i * 1);
+    return result;
+}
+
+int compute_ZGAkIeL(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+int compute_eSFvWMF(int input) {
+    int result = input * 15;
+    for(int i = 0; i < 16; i++) result += (i * 5);
+    return result;
+}
+
+int compute_H276Quc(int input) {
+    int result = input * 65;
+    for(int i = 0; i < 16; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} CThzLnPY_ctx_t;
+
+void init_ctx(CThzLnPY_ctx_t *ctx) {
+    ctx->id = 8529;
+    ctx->coefficient = 7.5;
+    ctx->flags = 171;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[47];
+    double coefficient;
+    uint8_t flags;
+} oOXAMgAQ_ctx_t;
+
+void init_ctx(oOXAMgAQ_ctx_t *ctx) {
+    ctx->id = 4973;
+    ctx->coefficient = 6.7;
+    ctx->flags = 114;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[66];
+    double coefficient;
+    uint8_t flags;
+} LvDVS9Vv_ctx_t;
+
+void init_ctx(LvDVS9Vv_ctx_t *ctx) {
+    ctx->id = 1973;
+    ctx->coefficient = 9.1;
+    ctx->flags = 250;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} G1TEsEnv_ctx_t;
+
+void init_ctx(G1TEsEnv_ctx_t *ctx) {
+    ctx->id = 5884;
+    ctx->coefficient = 4.8;
+    ctx->flags = 32;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[70];
+    double coefficient;
+    uint8_t flags;
+} zbjTV7s3_ctx_t;
+
+void init_ctx(zbjTV7s3_ctx_t *ctx) {
+    ctx->id = 9512;
+    ctx->coefficient = 3.6;
+    ctx->flags = 26;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} ihJ1Lwwx_ctx_t;
+
+void init_ctx(ihJ1Lwwx_ctx_t *ctx) {
+    ctx->id = 7691;
+    ctx->coefficient = 4.7;
+    ctx->flags = 222;
+}
+
+int compute_V3oBV1s(int input) {
+    int result = input * 20;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} ncslDYHA_ctx_t;
+
+void init_ctx(ncslDYHA_ctx_t *ctx) {
+    ctx->id = 5051;
+    ctx->coefficient = 5.6;
+    ctx->flags = 242;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} LJQWzKD6_ctx_t;
+
+void init_ctx(LJQWzKD6_ctx_t *ctx) {
+    ctx->id = 6026;
+    ctx->coefficient = 4.7;
+    ctx->flags = 12;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} pmctBZWR_ctx_t;
+
+void init_ctx(pmctBZWR_ctx_t *ctx) {
+    ctx->id = 2883;
+    ctx->coefficient = 7.3;
+    ctx->flags = 89;
+}
+
+int compute_cnEHLUf(int input) {
+    int result = input * 19;
+    for(int i = 0; i < 11; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} UEhHrmKj_ctx_t;
+
+void init_ctx(UEhHrmKj_ctx_t *ctx) {
+    ctx->id = 8496;
+    ctx->coefficient = 6.9;
+    ctx->flags = 189;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} ygB2PTul_ctx_t;
+
+void init_ctx(ygB2PTul_ctx_t *ctx) {
+    ctx->id = 1613;
+    ctx->coefficient = 1.0;
+    ctx->flags = 114;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[47];
+    double coefficient;
+    uint8_t flags;
+} nKDhPoZx_ctx_t;
+
+void init_ctx(nKDhPoZx_ctx_t *ctx) {
+    ctx->id = 6091;
+    ctx->coefficient = 2.6;
+    ctx->flags = 55;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[86];
+    double coefficient;
+    uint8_t flags;
+} LwOOtta8_ctx_t;
+
+void init_ctx(LwOOtta8_ctx_t *ctx) {
+    ctx->id = 3394;
+    ctx->coefficient = 2.8;
+    ctx->flags = 28;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} F6980uaw_ctx_t;
+
+void init_ctx(F6980uaw_ctx_t *ctx) {
+    ctx->id = 9957;
+    ctx->coefficient = 3.3;
+    ctx->flags = 212;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[48];
+    double coefficient;
+    uint8_t flags;
+} 2195BpoA_ctx_t;
+
+void init_ctx(2195BpoA_ctx_t *ctx) {
+    ctx->id = 4257;
+    ctx->coefficient = 6.8;
+    ctx->flags = 68;
+}
+
+int compute_USK9IR6(int input) {
+    int result = input * 30;
+    for(int i = 0; i < 4; i++) result += (i * 2);
+    return result;
+}
+
+int compute_bIW4VvJ(int input) {
+    int result = input * 13;
+    for(int i = 0; i < 16; i++) result += (i * 5);
+    return result;
+}
+
+int compute_odDCnCu(int input) {
+    int result = input * 29;
+    for(int i = 0; i < 18; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} VLfCTNI3_ctx_t;
+
+void init_ctx(VLfCTNI3_ctx_t *ctx) {
+    ctx->id = 2431;
+    ctx->coefficient = 6.2;
+    ctx->flags = 29;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} exF4AQmB_ctx_t;
+
+void init_ctx(exF4AQmB_ctx_t *ctx) {
+    ctx->id = 2813;
+    ctx->coefficient = 2.3;
+    ctx->flags = 95;
+}
+
+int compute_FQ0xrdA(int input) {
+    int result = input * 7;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} 2jjjerTD_ctx_t;
+
+void init_ctx(2jjjerTD_ctx_t *ctx) {
+    ctx->id = 2921;
+    ctx->coefficient = 5.6;
+    ctx->flags = 178;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[81];
+    double coefficient;
+    uint8_t flags;
+} 864qNkPo_ctx_t;
+
+void init_ctx(864qNkPo_ctx_t *ctx) {
+    ctx->id = 1988;
+    ctx->coefficient = 4.0;
+    ctx->flags = 220;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} J3v9fmi6_ctx_t;
+
+void init_ctx(J3v9fmi6_ctx_t *ctx) {
+    ctx->id = 7233;
+    ctx->coefficient = 2.0;
+    ctx->flags = 155;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} xT3LvYDz_ctx_t;
+
+void init_ctx(xT3LvYDz_ctx_t *ctx) {
+    ctx->id = 3416;
+    ctx->coefficient = 9.3;
+    ctx->flags = 109;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} PzF6i9SW_ctx_t;
+
+void init_ctx(PzF6i9SW_ctx_t *ctx) {
+    ctx->id = 5157;
+    ctx->coefficient = 4.2;
+    ctx->flags = 182;
+}
+
+int compute_blAaL8K(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 4; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} IYTdLQa1_ctx_t;
+
+void init_ctx(IYTdLQa1_ctx_t *ctx) {
+    ctx->id = 7879;
+    ctx->coefficient = 8.7;
+    ctx->flags = 229;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} K8FTirPZ_ctx_t;
+
+void init_ctx(K8FTirPZ_ctx_t *ctx) {
+    ctx->id = 6315;
+    ctx->coefficient = 3.6;
+    ctx->flags = 14;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[81];
+    double coefficient;
+    uint8_t flags;
+} IdGlCLom_ctx_t;
+
+void init_ctx(IdGlCLom_ctx_t *ctx) {
+    ctx->id = 7915;
+    ctx->coefficient = 5.4;
+    ctx->flags = 58;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} BfGuvPac_ctx_t;
+
+void init_ctx(BfGuvPac_ctx_t *ctx) {
+    ctx->id = 3737;
+    ctx->coefficient = 8.1;
+    ctx->flags = 241;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[82];
+    double coefficient;
+    uint8_t flags;
+} 6ovrP5Nk_ctx_t;
+
+void init_ctx(6ovrP5Nk_ctx_t *ctx) {
+    ctx->id = 5141;
+    ctx->coefficient = 7.1;
+    ctx->flags = 99;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} 4ANG2xnO_ctx_t;
+
+void init_ctx(4ANG2xnO_ctx_t *ctx) {
+    ctx->id = 4492;
+    ctx->coefficient = 2.4;
+    ctx->flags = 176;
+}
+
+int compute_7fYjKQi(int input) {
+    int result = input * 57;
+    for(int i = 0; i < 16; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} OyGxA5oe_ctx_t;
+
+void init_ctx(OyGxA5oe_ctx_t *ctx) {
+    ctx->id = 9715;
+    ctx->coefficient = 7.1;
+    ctx->flags = 252;
+}
+
+int compute_zSZXd0p(int input) {
+    int result = input * 27;
+    for(int i = 0; i < 10; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} LyyTQKWX_ctx_t;
+
+void init_ctx(LyyTQKWX_ctx_t *ctx) {
+    ctx->id = 7486;
+    ctx->coefficient = 5.8;
+    ctx->flags = 3;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} sRPT4btB_ctx_t;
+
+void init_ctx(sRPT4btB_ctx_t *ctx) {
+    ctx->id = 8826;
+    ctx->coefficient = 3.5;
+    ctx->flags = 7;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} CtPnWfHH_ctx_t;
+
+void init_ctx(CtPnWfHH_ctx_t *ctx) {
+    ctx->id = 9895;
+    ctx->coefficient = 7.8;
+    ctx->flags = 33;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} ntOyOvef_ctx_t;
+
+void init_ctx(ntOyOvef_ctx_t *ctx) {
+    ctx->id = 9641;
+    ctx->coefficient = 2.1;
+    ctx->flags = 189;
+}
+
+int compute_pO3PLK1(int input) {
+    int result = input * 67;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} wpbS9mPK_ctx_t;
+
+void init_ctx(wpbS9mPK_ctx_t *ctx) {
+    ctx->id = 5631;
+    ctx->coefficient = 0.8;
+    ctx->flags = 152;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} ZBS8rRx9_ctx_t;
+
+void init_ctx(ZBS8rRx9_ctx_t *ctx) {
+    ctx->id = 4778;
+    ctx->coefficient = 1.7;
+    ctx->flags = 134;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} dUBNFZWy_ctx_t;
+
+void init_ctx(dUBNFZWy_ctx_t *ctx) {
+    ctx->id = 9185;
+    ctx->coefficient = 8.8;
+    ctx->flags = 205;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[95];
+    double coefficient;
+    uint8_t flags;
+} pONvKDpg_ctx_t;
+
+void init_ctx(pONvKDpg_ctx_t *ctx) {
+    ctx->id = 8018;
+    ctx->coefficient = 7.5;
+    ctx->flags = 153;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[70];
+    double coefficient;
+    uint8_t flags;
+} 8Axn48kt_ctx_t;
+
+void init_ctx(8Axn48kt_ctx_t *ctx) {
+    ctx->id = 1590;
+    ctx->coefficient = 1.4;
+    ctx->flags = 128;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} RjhlgYD3_ctx_t;
+
+void init_ctx(RjhlgYD3_ctx_t *ctx) {
+    ctx->id = 2322;
+    ctx->coefficient = 7.0;
+    ctx->flags = 223;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} pdrqwRsK_ctx_t;
+
+void init_ctx(pdrqwRsK_ctx_t *ctx) {
+    ctx->id = 7838;
+    ctx->coefficient = 5.6;
+    ctx->flags = 86;
+}
+
+int compute_bUmxUAO(int input) {
+    int result = input * 26;
+    for(int i = 0; i < 18; i++) result += (i * 2);
+    return result;
+}
+
+int compute_TmOmhzR(int input) {
+    int result = input * 63;
+    for(int i = 0; i < 11; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} kmw6d5fR_ctx_t;
+
+void init_ctx(kmw6d5fR_ctx_t *ctx) {
+    ctx->id = 8047;
+    ctx->coefficient = 3.0;
+    ctx->flags = 250;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} aZcOup3T_ctx_t;
+
+void init_ctx(aZcOup3T_ctx_t *ctx) {
+    ctx->id = 9612;
+    ctx->coefficient = 4.3;
+    ctx->flags = 20;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} pLNV7TQ9_ctx_t;
+
+void init_ctx(pLNV7TQ9_ctx_t *ctx) {
+    ctx->id = 4651;
+    ctx->coefficient = 5.8;
+    ctx->flags = 142;
+}
+
+int compute_RcIadk8(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 18; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} Bqj0DtpM_ctx_t;
+
+void init_ctx(Bqj0DtpM_ctx_t *ctx) {
+    ctx->id = 6786;
+    ctx->coefficient = 2.4;
+    ctx->flags = 59;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} ld0Npah0_ctx_t;
+
+void init_ctx(ld0Npah0_ctx_t *ctx) {
+    ctx->id = 2199;
+    ctx->coefficient = 4.4;
+    ctx->flags = 116;
+}
+
+int compute_bNiKdt1(int input) {
+    int result = input * 63;
+    for(int i = 0; i < 16; i++) result += (i * 5);
+    return result;
+}
+
+int compute_0IBHAyL(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 10; i++) result += (i * 1);
+    return result;
+}
+
+int compute_ZaHLMFO(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 8; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} AprnppG4_ctx_t;
+
+void init_ctx(AprnppG4_ctx_t *ctx) {
+    ctx->id = 1193;
+    ctx->coefficient = 1.9;
+    ctx->flags = 191;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} 35qugFtA_ctx_t;
+
+void init_ctx(35qugFtA_ctx_t *ctx) {
+    ctx->id = 3012;
+    ctx->coefficient = 9.5;
+    ctx->flags = 65;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} HrYsuUEY_ctx_t;
+
+void init_ctx(HrYsuUEY_ctx_t *ctx) {
+    ctx->id = 9235;
+    ctx->coefficient = 7.9;
+    ctx->flags = 177;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[35];
+    double coefficient;
+    uint8_t flags;
+} zZK4iU4n_ctx_t;
+
+void init_ctx(zZK4iU4n_ctx_t *ctx) {
+    ctx->id = 4680;
+    ctx->coefficient = 7.4;
+    ctx->flags = 222;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} OODwIM54_ctx_t;
+
+void init_ctx(OODwIM54_ctx_t *ctx) {
+    ctx->id = 1298;
+    ctx->coefficient = 5.4;
+    ctx->flags = 174;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} qNdFGZMQ_ctx_t;
+
+void init_ctx(qNdFGZMQ_ctx_t *ctx) {
+    ctx->id = 1500;
+    ctx->coefficient = 8.0;
+    ctx->flags = 253;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} JQt0iaff_ctx_t;
+
+void init_ctx(JQt0iaff_ctx_t *ctx) {
+    ctx->id = 6215;
+    ctx->coefficient = 5.0;
+    ctx->flags = 217;
+}
+
+int compute_wcHQYGy(int input) {
+    int result = input * 56;
+    for(int i = 0; i < 4; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[35];
+    double coefficient;
+    uint8_t flags;
+} nBwKthhh_ctx_t;
+
+void init_ctx(nBwKthhh_ctx_t *ctx) {
+    ctx->id = 7635;
+    ctx->coefficient = 5.5;
+    ctx->flags = 168;
+}
+
+int compute_JB6IJQk(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} JM4L7xYI_ctx_t;
+
+void init_ctx(JM4L7xYI_ctx_t *ctx) {
+    ctx->id = 2745;
+    ctx->coefficient = 9.2;
+    ctx->flags = 144;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} 6sRJ3DAg_ctx_t;
+
+void init_ctx(6sRJ3DAg_ctx_t *ctx) {
+    ctx->id = 6569;
+    ctx->coefficient = 6.4;
+    ctx->flags = 101;
+}
+
+int compute_QqGJBsO(int input) {
+    int result = input * 27;
+    for(int i = 0; i < 11; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} SbgEcJPZ_ctx_t;
+
+void init_ctx(SbgEcJPZ_ctx_t *ctx) {
+    ctx->id = 3574;
+    ctx->coefficient = 7.0;
+    ctx->flags = 166;
+}
+
+int compute_2KVPX9y(int input) {
+    int result = input * 55;
+    for(int i = 0; i < 18; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} mqcBVddf_ctx_t;
+
+void init_ctx(mqcBVddf_ctx_t *ctx) {
+    ctx->id = 9164;
+    ctx->coefficient = 0.7;
+    ctx->flags = 56;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} OSf7fDqr_ctx_t;
+
+void init_ctx(OSf7fDqr_ctx_t *ctx) {
+    ctx->id = 1269;
+    ctx->coefficient = 8.4;
+    ctx->flags = 228;
+}
+
+int compute_RJpvam4(int input) {
+    int result = input * 51;
+    for(int i = 0; i < 16; i++) result += (i * 3);
+    return result;
+}
+
+int compute_80ZfaTH(int input) {
+    int result = input * 60;
+    for(int i = 0; i < 7; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} HDpC8WRL_ctx_t;
+
+void init_ctx(HDpC8WRL_ctx_t *ctx) {
+    ctx->id = 9803;
+    ctx->coefficient = 4.8;
+    ctx->flags = 64;
+}
+
+int compute_YMoVgIY(int input) {
+    int result = input * 24;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} BbZgURxu_ctx_t;
+
+void init_ctx(BbZgURxu_ctx_t *ctx) {
+    ctx->id = 4841;
+    ctx->coefficient = 8.4;
+    ctx->flags = 216;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} DMi2saTF_ctx_t;
+
+void init_ctx(DMi2saTF_ctx_t *ctx) {
+    ctx->id = 1886;
+    ctx->coefficient = 8.5;
+    ctx->flags = 130;
+}
+
+int compute_9L7RZqG(int input) {
+    int result = input * 36;
+    for(int i = 0; i < 10; i++) result += (i * 3);
+    return result;
+}
+
+int compute_Gc5hzsf(int input) {
+    int result = input * 2;
+    for(int i = 0; i < 12; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} J73B1PEI_ctx_t;
+
+void init_ctx(J73B1PEI_ctx_t *ctx) {
+    ctx->id = 1110;
+    ctx->coefficient = 2.1;
+    ctx->flags = 252;
+}
+
+int compute_JA4a71g(int input) {
+    int result = input * 63;
+    for(int i = 0; i < 3; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} QnRrtxEp_ctx_t;
+
+void init_ctx(QnRrtxEp_ctx_t *ctx) {
+    ctx->id = 9897;
+    ctx->coefficient = 1.5;
+    ctx->flags = 172;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} EfDj6t7G_ctx_t;
+
+void init_ctx(EfDj6t7G_ctx_t *ctx) {
+    ctx->id = 4645;
+    ctx->coefficient = 7.9;
+    ctx->flags = 149;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} JOhifehv_ctx_t;
+
+void init_ctx(JOhifehv_ctx_t *ctx) {
+    ctx->id = 7781;
+    ctx->coefficient = 1.4;
+    ctx->flags = 107;
+}
+
+int compute_Ugb3Qap(int input) {
+    int result = input * 69;
+    for(int i = 0; i < 15; i++) result += (i * 3);
+    return result;
+}
+
+int compute_eYvO3uu(int input) {
+    int result = input * 34;
+    for(int i = 0; i < 14; i++) result += (i * 2);
+    return result;
+}
+
+int compute_ChE7nng(int input) {
+    int result = input * 35;
+    for(int i = 0; i < 4; i++) result += (i * 5);
+    return result;
+}
+
+int compute_SZ439zN(int input) {
+    int result = input * 47;
+    for(int i = 0; i < 12; i++) result += (i * 1);
+    return result;
+}
+
+int compute_ALUpvl9(int input) {
+    int result = input * 42;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+int compute_vXPn003(int input) {
+    int result = input * 48;
+    for(int i = 0; i < 7; i++) result += (i * 4);
+    return result;
+}
+
+int compute_aXJkQy9(int input) {
+    int result = input * 22;
+    for(int i = 0; i < 14; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} 0KBcpyjq_ctx_t;
+
+void init_ctx(0KBcpyjq_ctx_t *ctx) {
+    ctx->id = 8923;
+    ctx->coefficient = 1.1;
+    ctx->flags = 196;
+}
+
+int compute_lBEJH7I(int input) {
+    int result = input * 19;
+    for(int i = 0; i < 5; i++) result += (i * 3);
+    return result;
+}
+
+int compute_Hvzv8VM(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 13; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} TsqGjBMQ_ctx_t;
+
+void init_ctx(TsqGjBMQ_ctx_t *ctx) {
+    ctx->id = 7268;
+    ctx->coefficient = 2.1;
+    ctx->flags = 118;
+}
+
+int compute_a3sFfyT(int input) {
+    int result = input * 37;
+    for(int i = 0; i < 11; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} y3bc3kfL_ctx_t;
+
+void init_ctx(y3bc3kfL_ctx_t *ctx) {
+    ctx->id = 7439;
+    ctx->coefficient = 9.6;
+    ctx->flags = 40;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} b9uBGiAB_ctx_t;
+
+void init_ctx(b9uBGiAB_ctx_t *ctx) {
+    ctx->id = 4798;
+    ctx->coefficient = 4.1;
+    ctx->flags = 149;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} 30GA2BYT_ctx_t;
+
+void init_ctx(30GA2BYT_ctx_t *ctx) {
+    ctx->id = 3438;
+    ctx->coefficient = 1.1;
+    ctx->flags = 66;
+}
+
+int compute_XgvuFow(int input) {
+    int result = input * 15;
+    for(int i = 0; i < 4; i++) result += (i * 1);
+    return result;
+}
+
+int compute_kZ0hueR(int input) {
+    int result = input * 46;
+    for(int i = 0; i < 11; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} U3Bu7od1_ctx_t;
+
+void init_ctx(U3Bu7od1_ctx_t *ctx) {
+    ctx->id = 4509;
+    ctx->coefficient = 0.2;
+    ctx->flags = 48;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} B1lXutvw_ctx_t;
+
+void init_ctx(B1lXutvw_ctx_t *ctx) {
+    ctx->id = 1154;
+    ctx->coefficient = 8.5;
+    ctx->flags = 22;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} HjXNwZqc_ctx_t;
+
+void init_ctx(HjXNwZqc_ctx_t *ctx) {
+    ctx->id = 4401;
+    ctx->coefficient = 0.6;
+    ctx->flags = 235;
+}
+
+int compute_fJdkKNJ(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} NlnFW28q_ctx_t;
+
+void init_ctx(NlnFW28q_ctx_t *ctx) {
+    ctx->id = 3119;
+    ctx->coefficient = 4.5;
+    ctx->flags = 243;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} yJMHNGhm_ctx_t;
+
+void init_ctx(yJMHNGhm_ctx_t *ctx) {
+    ctx->id = 2865;
+    ctx->coefficient = 2.5;
+    ctx->flags = 143;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} Gw0HF59H_ctx_t;
+
+void init_ctx(Gw0HF59H_ctx_t *ctx) {
+    ctx->id = 4787;
+    ctx->coefficient = 2.6;
+    ctx->flags = 10;
+}
+
+int compute_0nzcbSp(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 8; i++) result += (i * 2);
+    return result;
+}
+
+int compute_pxLKNcv(int input) {
+    int result = input * 54;
+    for(int i = 0; i < 8; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} 0ei8Nw91_ctx_t;
+
+void init_ctx(0ei8Nw91_ctx_t *ctx) {
+    ctx->id = 7384;
+    ctx->coefficient = 5.5;
+    ctx->flags = 9;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} VxxAZ3Bf_ctx_t;
+
+void init_ctx(VxxAZ3Bf_ctx_t *ctx) {
+    ctx->id = 1471;
+    ctx->coefficient = 1.3;
+    ctx->flags = 99;
+}
+
+int compute_xzC7xOM(int input) {
+    int result = input * 31;
+    for(int i = 0; i < 9; i++) result += (i * 4);
+    return result;
+}
+
+int compute_BJBrnMy(int input) {
+    int result = input * 69;
+    for(int i = 0; i < 4; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} N9HlEmF1_ctx_t;
+
+void init_ctx(N9HlEmF1_ctx_t *ctx) {
+    ctx->id = 2507;
+    ctx->coefficient = 9.0;
+    ctx->flags = 174;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} yV9e8kvP_ctx_t;
+
+void init_ctx(yV9e8kvP_ctx_t *ctx) {
+    ctx->id = 1846;
+    ctx->coefficient = 8.7;
+    ctx->flags = 87;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} 3mzL5IbR_ctx_t;
+
+void init_ctx(3mzL5IbR_ctx_t *ctx) {
+    ctx->id = 8612;
+    ctx->coefficient = 7.0;
+    ctx->flags = 44;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} RNL3yIhE_ctx_t;
+
+void init_ctx(RNL3yIhE_ctx_t *ctx) {
+    ctx->id = 7775;
+    ctx->coefficient = 8.3;
+    ctx->flags = 74;
+}
+
+int compute_RthxbC9(int input) {
+    int result = input * 5;
+    for(int i = 0; i < 5; i++) result += (i * 3);
+    return result;
+}
+
+int compute_0xz99vX(int input) {
+    int result = input * 45;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} SbevxFQq_ctx_t;
+
+void init_ctx(SbevxFQq_ctx_t *ctx) {
+    ctx->id = 9084;
+    ctx->coefficient = 10.0;
+    ctx->flags = 222;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} KCTAm6W0_ctx_t;
+
+void init_ctx(KCTAm6W0_ctx_t *ctx) {
+    ctx->id = 3673;
+    ctx->coefficient = 8.6;
+    ctx->flags = 219;
+}
+
+int compute_XKoWRxn(int input) {
+    int result = input * 34;
+    for(int i = 0; i < 14; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} AZRjiQKR_ctx_t;
+
+void init_ctx(AZRjiQKR_ctx_t *ctx) {
+    ctx->id = 9884;
+    ctx->coefficient = 7.7;
+    ctx->flags = 60;
+}
+
+int compute_2czpS8I(int input) {
+    int result = input * 49;
+    for(int i = 0; i < 11; i++) result += (i * 4);
+    return result;
+}
+
+int compute_8yyns2u(int input) {
+    int result = input * 30;
+    for(int i = 0; i < 16; i++) result += (i * 2);
+    return result;
+}
+
+int compute_aqrnj7i(int input) {
+    int result = input * 7;
+    for(int i = 0; i < 16; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} 7ntlHz0w_ctx_t;
+
+void init_ctx(7ntlHz0w_ctx_t *ctx) {
+    ctx->id = 6000;
+    ctx->coefficient = 9.1;
+    ctx->flags = 117;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} u5CWPy1R_ctx_t;
+
+void init_ctx(u5CWPy1R_ctx_t *ctx) {
+    ctx->id = 3894;
+    ctx->coefficient = 4.3;
+    ctx->flags = 130;
+}
+
+int compute_Qe8te6R(int input) {
+    int result = input * 45;
+    for(int i = 0; i < 14; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} i8nrOB8s_ctx_t;
+
+void init_ctx(i8nrOB8s_ctx_t *ctx) {
+    ctx->id = 1732;
+    ctx->coefficient = 6.6;
+    ctx->flags = 27;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} JuSdHvOJ_ctx_t;
+
+void init_ctx(JuSdHvOJ_ctx_t *ctx) {
+    ctx->id = 4602;
+    ctx->coefficient = 6.1;
+    ctx->flags = 180;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} yfUnsZku_ctx_t;
+
+void init_ctx(yfUnsZku_ctx_t *ctx) {
+    ctx->id = 2495;
+    ctx->coefficient = 5.3;
+    ctx->flags = 107;
+}
+
+int compute_64y0Svu(int input) {
+    int result = input * 42;
+    for(int i = 0; i < 3; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} nNxDvmBe_ctx_t;
+
+void init_ctx(nNxDvmBe_ctx_t *ctx) {
+    ctx->id = 9286;
+    ctx->coefficient = 9.1;
+    ctx->flags = 197;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} 7dW2TdHR_ctx_t;
+
+void init_ctx(7dW2TdHR_ctx_t *ctx) {
+    ctx->id = 7729;
+    ctx->coefficient = 9.5;
+    ctx->flags = 157;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[66];
+    double coefficient;
+    uint8_t flags;
+} bFJLOHka_ctx_t;
+
+void init_ctx(bFJLOHka_ctx_t *ctx) {
+    ctx->id = 2961;
+    ctx->coefficient = 0.8;
+    ctx->flags = 105;
+}
+
+int compute_uhvWPBD(int input) {
+    int result = input * 47;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} rhlFGVD8_ctx_t;
+
+void init_ctx(rhlFGVD8_ctx_t *ctx) {
+    ctx->id = 9256;
+    ctx->coefficient = 9.3;
+    ctx->flags = 134;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} raPhsdTd_ctx_t;
+
+void init_ctx(raPhsdTd_ctx_t *ctx) {
+    ctx->id = 6950;
+    ctx->coefficient = 8.5;
+    ctx->flags = 92;
+}
+
+int compute_mYXIcR8(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 7; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} 8b7axrsT_ctx_t;
+
+void init_ctx(8b7axrsT_ctx_t *ctx) {
+    ctx->id = 6927;
+    ctx->coefficient = 6.5;
+    ctx->flags = 125;
+}
+
+int compute_Z617eul(int input) {
+    int result = input * 4;
+    for(int i = 0; i < 10; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} H5IIX9YJ_ctx_t;
+
+void init_ctx(H5IIX9YJ_ctx_t *ctx) {
+    ctx->id = 1682;
+    ctx->coefficient = 6.9;
+    ctx->flags = 1;
+}
+
+int compute_a35Y0jU(int input) {
+    int result = input * 28;
+    for(int i = 0; i < 15; i++) result += (i * 3);
+    return result;
+}
+
+int compute_6JjsjRE(int input) {
+    int result = input * 7;
+    for(int i = 0; i < 16; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} eys2h5kn_ctx_t;
+
+void init_ctx(eys2h5kn_ctx_t *ctx) {
+    ctx->id = 7023;
+    ctx->coefficient = 9.3;
+    ctx->flags = 242;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} 2v0erwfw_ctx_t;
+
+void init_ctx(2v0erwfw_ctx_t *ctx) {
+    ctx->id = 9268;
+    ctx->coefficient = 5.7;
+    ctx->flags = 63;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} vZPZE3C3_ctx_t;
+
+void init_ctx(vZPZE3C3_ctx_t *ctx) {
+    ctx->id = 2792;
+    ctx->coefficient = 7.5;
+    ctx->flags = 189;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} znANKqh1_ctx_t;
+
+void init_ctx(znANKqh1_ctx_t *ctx) {
+    ctx->id = 7317;
+    ctx->coefficient = 7.5;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} x6Bx7llG_ctx_t;
+
+void init_ctx(x6Bx7llG_ctx_t *ctx) {
+    ctx->id = 7361;
+    ctx->coefficient = 4.4;
+    ctx->flags = 183;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} EQniqEh8_ctx_t;
+
+void init_ctx(EQniqEh8_ctx_t *ctx) {
+    ctx->id = 5068;
+    ctx->coefficient = 0.3;
+    ctx->flags = 254;
+}
+
+int compute_Oh1NahD(int input) {
+    int result = input * 18;
+    for(int i = 0; i < 11; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[55];
+    double coefficient;
+    uint8_t flags;
+} zYcuQRFF_ctx_t;
+
+void init_ctx(zYcuQRFF_ctx_t *ctx) {
+    ctx->id = 1548;
+    ctx->coefficient = 4.7;
+    ctx->flags = 188;
+}
+
+int compute_xUBpCH5(int input) {
+    int result = input * 49;
+    for(int i = 0; i < 7; i++) result += (i * 5);
+    return result;
+}
+
+int compute_Fn19i9m(int input) {
+    int result = input * 24;
+    for(int i = 0; i < 11; i++) result += (i * 4);
+    return result;
+}
+
+int compute_2sE3AjF(int input) {
+    int result = input * 19;
+    for(int i = 0; i < 5; i++) result += (i * 5);
+    return result;
+}
+
+int compute_TMZpFuq(int input) {
+    int result = input * 43;
+    for(int i = 0; i < 18; i++) result += (i * 1);
+    return result;
+}
+
+int compute_YxvsbY8(int input) {
+    int result = input * 24;
+    for(int i = 0; i < 5; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} yqzOAaqk_ctx_t;
+
+void init_ctx(yqzOAaqk_ctx_t *ctx) {
+    ctx->id = 4781;
+    ctx->coefficient = 9.0;
+    ctx->flags = 200;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} 8VQA2Qxf_ctx_t;
+
+void init_ctx(8VQA2Qxf_ctx_t *ctx) {
+    ctx->id = 8504;
+    ctx->coefficient = 6.1;
+    ctx->flags = 61;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} 6h1hmuYL_ctx_t;
+
+void init_ctx(6h1hmuYL_ctx_t *ctx) {
+    ctx->id = 9301;
+    ctx->coefficient = 8.6;
+    ctx->flags = 136;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} WYei9sed_ctx_t;
+
+void init_ctx(WYei9sed_ctx_t *ctx) {
+    ctx->id = 3884;
+    ctx->coefficient = 6.7;
+    ctx->flags = 176;
+}
+
+int compute_WCg0J6z(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+int compute_jahOEIG(int input) {
+    int result = input * 36;
+    for(int i = 0; i < 3; i++) result += (i * 4);
+    return result;
+}
+
+int compute_yoyYfq1(int input) {
+    int result = input * 68;
+    for(int i = 0; i < 14; i++) result += (i * 1);
+    return result;
+}
+
+int compute_NeOnOZR(int input) {
+    int result = input * 66;
+    for(int i = 0; i < 17; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} Zd3iyVhv_ctx_t;
+
+void init_ctx(Zd3iyVhv_ctx_t *ctx) {
+    ctx->id = 5307;
+    ctx->coefficient = 6.8;
+    ctx->flags = 47;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} BCOKFHdN_ctx_t;
+
+void init_ctx(BCOKFHdN_ctx_t *ctx) {
+    ctx->id = 7846;
+    ctx->coefficient = 1.6;
+    ctx->flags = 230;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} w6OA5QWO_ctx_t;
+
+void init_ctx(w6OA5QWO_ctx_t *ctx) {
+    ctx->id = 7827;
+    ctx->coefficient = 0.4;
+    ctx->flags = 193;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} fkKxBu0G_ctx_t;
+
+void init_ctx(fkKxBu0G_ctx_t *ctx) {
+    ctx->id = 8519;
+    ctx->coefficient = 4.4;
+    ctx->flags = 1;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} PILaW4vH_ctx_t;
+
+void init_ctx(PILaW4vH_ctx_t *ctx) {
+    ctx->id = 3191;
+    ctx->coefficient = 8.3;
+    ctx->flags = 74;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} 8urrprKg_ctx_t;
+
+void init_ctx(8urrprKg_ctx_t *ctx) {
+    ctx->id = 1644;
+    ctx->coefficient = 6.1;
+    ctx->flags = 187;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} tVHkEGHV_ctx_t;
+
+void init_ctx(tVHkEGHV_ctx_t *ctx) {
+    ctx->id = 8418;
+    ctx->coefficient = 5.6;
+    ctx->flags = 194;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} V4P4Xsz9_ctx_t;
+
+void init_ctx(V4P4Xsz9_ctx_t *ctx) {
+    ctx->id = 8641;
+    ctx->coefficient = 2.9;
+    ctx->flags = 241;
+}
+
+int compute_qRaZffl(int input) {
+    int result = input * 66;
+    for(int i = 0; i < 7; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} ocA2wjiT_ctx_t;
+
+void init_ctx(ocA2wjiT_ctx_t *ctx) {
+    ctx->id = 9030;
+    ctx->coefficient = 1.2;
+    ctx->flags = 207;
+}
+
+int compute_b2KttAO(int input) {
+    int result = input * 39;
+    for(int i = 0; i < 7; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} Lcp8yJIR_ctx_t;
+
+void init_ctx(Lcp8yJIR_ctx_t *ctx) {
+    ctx->id = 8513;
+    ctx->coefficient = 7.9;
+    ctx->flags = 172;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} m2QjRk8n_ctx_t;
+
+void init_ctx(m2QjRk8n_ctx_t *ctx) {
+    ctx->id = 5967;
+    ctx->coefficient = 7.7;
+    ctx->flags = 214;
+}
+
+int compute_mm796K7(int input) {
+    int result = input * 21;
+    for(int i = 0; i < 4; i++) result += (i * 3);
+    return result;
+}
+
+int compute_dQvLOS2(int input) {
+    int result = input * 36;
+    for(int i = 0; i < 17; i++) result += (i * 1);
+    return result;
+}
+
+int compute_PfYW2GT(int input) {
+    int result = input * 13;
+    for(int i = 0; i < 3; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} VGf1fXVU_ctx_t;
+
+void init_ctx(VGf1fXVU_ctx_t *ctx) {
+    ctx->id = 9038;
+    ctx->coefficient = 3.1;
+    ctx->flags = 95;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} h2PwEw4k_ctx_t;
+
+void init_ctx(h2PwEw4k_ctx_t *ctx) {
+    ctx->id = 6617;
+    ctx->coefficient = 3.9;
+    ctx->flags = 153;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} i5wHtKNU_ctx_t;
+
+void init_ctx(i5wHtKNU_ctx_t *ctx) {
+    ctx->id = 9475;
+    ctx->coefficient = 5.7;
+    ctx->flags = 122;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[86];
+    double coefficient;
+    uint8_t flags;
+} 4MoQnI9s_ctx_t;
+
+void init_ctx(4MoQnI9s_ctx_t *ctx) {
+    ctx->id = 8173;
+    ctx->coefficient = 3.8;
+    ctx->flags = 38;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} Xs6dv5Kf_ctx_t;
+
+void init_ctx(Xs6dv5Kf_ctx_t *ctx) {
+    ctx->id = 9015;
+    ctx->coefficient = 7.2;
+    ctx->flags = 198;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} nVPQmkfb_ctx_t;
+
+void init_ctx(nVPQmkfb_ctx_t *ctx) {
+    ctx->id = 3692;
+    ctx->coefficient = 7.3;
+    ctx->flags = 34;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} pFVCfmcz_ctx_t;
+
+void init_ctx(pFVCfmcz_ctx_t *ctx) {
+    ctx->id = 2093;
+    ctx->coefficient = 10.0;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} Kdt9jNGj_ctx_t;
+
+void init_ctx(Kdt9jNGj_ctx_t *ctx) {
+    ctx->id = 6214;
+    ctx->coefficient = 8.3;
+    ctx->flags = 181;
+}
+
+int compute_JwzEWA7(int input) {
+    int result = input * 50;
+    for(int i = 0; i < 4; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} UEc9rmao_ctx_t;
+
+void init_ctx(UEc9rmao_ctx_t *ctx) {
+    ctx->id = 8722;
+    ctx->coefficient = 6.0;
+    ctx->flags = 31;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} has4aqz8_ctx_t;
+
+void init_ctx(has4aqz8_ctx_t *ctx) {
+    ctx->id = 9713;
+    ctx->coefficient = 7.9;
+    ctx->flags = 125;
+}
+
+int compute_8jWntSA(int input) {
+    int result = input * 38;
+    for(int i = 0; i < 6; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} F6Iy8ZEk_ctx_t;
+
+void init_ctx(F6Iy8ZEk_ctx_t *ctx) {
+    ctx->id = 7830;
+    ctx->coefficient = 6.7;
+    ctx->flags = 118;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} UgfJSMiN_ctx_t;
+
+void init_ctx(UgfJSMiN_ctx_t *ctx) {
+    ctx->id = 9565;
+    ctx->coefficient = 6.3;
+    ctx->flags = 8;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} VVc2Uifi_ctx_t;
+
+void init_ctx(VVc2Uifi_ctx_t *ctx) {
+    ctx->id = 5062;
+    ctx->coefficient = 6.1;
+    ctx->flags = 144;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} shUBenAf_ctx_t;
+
+void init_ctx(shUBenAf_ctx_t *ctx) {
+    ctx->id = 9340;
+    ctx->coefficient = 3.3;
+    ctx->flags = 55;
+}
+
+int compute_sqzK8PA(int input) {
+    int result = input * 13;
+    for(int i = 0; i < 12; i++) result += (i * 1);
+    return result;
+}
+
+int compute_GtwcLw1(int input) {
+    int result = input * 26;
+    for(int i = 0; i < 7; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} UEzWY1z2_ctx_t;
+
+void init_ctx(UEzWY1z2_ctx_t *ctx) {
+    ctx->id = 2699;
+    ctx->coefficient = 9.1;
+    ctx->flags = 206;
+}
+
+int compute_zthUVSn(int input) {
+    int result = input * 51;
+    for(int i = 0; i < 16; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} TXLn6A7i_ctx_t;
+
+void init_ctx(TXLn6A7i_ctx_t *ctx) {
+    ctx->id = 1752;
+    ctx->coefficient = 3.5;
+    ctx->flags = 116;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} X35kSqsm_ctx_t;
+
+void init_ctx(X35kSqsm_ctx_t *ctx) {
+    ctx->id = 8835;
+    ctx->coefficient = 5.1;
+    ctx->flags = 147;
+}
+
+int compute_pmmNjem(int input) {
+    int result = input * 12;
+    for(int i = 0; i < 7; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[60];
+    double coefficient;
+    uint8_t flags;
+} dxL9ok2R_ctx_t;
+
+void init_ctx(dxL9ok2R_ctx_t *ctx) {
+    ctx->id = 4378;
+    ctx->coefficient = 9.7;
+    ctx->flags = 17;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} kQFKoYeE_ctx_t;
+
+void init_ctx(kQFKoYeE_ctx_t *ctx) {
+    ctx->id = 3635;
+    ctx->coefficient = 4.9;
+    ctx->flags = 161;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} ZYCcKelJ_ctx_t;
+
+void init_ctx(ZYCcKelJ_ctx_t *ctx) {
+    ctx->id = 8957;
+    ctx->coefficient = 1.8;
+    ctx->flags = 101;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} FetGzlLG_ctx_t;
+
+void init_ctx(FetGzlLG_ctx_t *ctx) {
+    ctx->id = 4962;
+    ctx->coefficient = 4.0;
+    ctx->flags = 60;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[70];
+    double coefficient;
+    uint8_t flags;
+} eGkF5L7f_ctx_t;
+
+void init_ctx(eGkF5L7f_ctx_t *ctx) {
+    ctx->id = 6202;
+    ctx->coefficient = 3.0;
+    ctx->flags = 248;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} loclQs8T_ctx_t;
+
+void init_ctx(loclQs8T_ctx_t *ctx) {
+    ctx->id = 7224;
+    ctx->coefficient = 2.6;
+    ctx->flags = 173;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} mW2GOPiT_ctx_t;
+
+void init_ctx(mW2GOPiT_ctx_t *ctx) {
+    ctx->id = 4479;
+    ctx->coefficient = 5.1;
+    ctx->flags = 114;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[81];
+    double coefficient;
+    uint8_t flags;
+} qYkrdsPR_ctx_t;
+
+void init_ctx(qYkrdsPR_ctx_t *ctx) {
+    ctx->id = 5057;
+    ctx->coefficient = 9.4;
+    ctx->flags = 172;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} jyWfrQND_ctx_t;
+
+void init_ctx(jyWfrQND_ctx_t *ctx) {
+    ctx->id = 7200;
+    ctx->coefficient = 9.3;
+    ctx->flags = 241;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} nR20TEBA_ctx_t;
+
+void init_ctx(nR20TEBA_ctx_t *ctx) {
+    ctx->id = 5350;
+    ctx->coefficient = 1.0;
+    ctx->flags = 116;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} PpunYo8v_ctx_t;
+
+void init_ctx(PpunYo8v_ctx_t *ctx) {
+    ctx->id = 4404;
+    ctx->coefficient = 1.2;
+    ctx->flags = 7;
+}
+
+int compute_CG1rCgZ(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 12; i++) result += (i * 1);
+    return result;
+}
+
+int compute_9c0Mr8U(int input) {
+    int result = input * 35;
+    for(int i = 0; i < 4; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} LAg6G840_ctx_t;
+
+void init_ctx(LAg6G840_ctx_t *ctx) {
+    ctx->id = 9365;
+    ctx->coefficient = 2.6;
+    ctx->flags = 35;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} U3A6l29x_ctx_t;
+
+void init_ctx(U3A6l29x_ctx_t *ctx) {
+    ctx->id = 8955;
+    ctx->coefficient = 5.5;
+    ctx->flags = 88;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} 1AJQ9LCB_ctx_t;
+
+void init_ctx(1AJQ9LCB_ctx_t *ctx) {
+    ctx->id = 7886;
+    ctx->coefficient = 6.0;
+    ctx->flags = 105;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} L3ZIYPPM_ctx_t;
+
+void init_ctx(L3ZIYPPM_ctx_t *ctx) {
+    ctx->id = 2036;
+    ctx->coefficient = 0.2;
+    ctx->flags = 187;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} L1WfOsnp_ctx_t;
+
+void init_ctx(L1WfOsnp_ctx_t *ctx) {
+    ctx->id = 6875;
+    ctx->coefficient = 7.4;
+    ctx->flags = 142;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} iAJii70q_ctx_t;
+
+void init_ctx(iAJii70q_ctx_t *ctx) {
+    ctx->id = 8602;
+    ctx->coefficient = 6.0;
+    ctx->flags = 108;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[92];
+    double coefficient;
+    uint8_t flags;
+} yU9m0RJn_ctx_t;
+
+void init_ctx(yU9m0RJn_ctx_t *ctx) {
+    ctx->id = 3808;
+    ctx->coefficient = 9.8;
+    ctx->flags = 2;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} b8wqpsPa_ctx_t;
+
+void init_ctx(b8wqpsPa_ctx_t *ctx) {
+    ctx->id = 8376;
+    ctx->coefficient = 5.6;
+    ctx->flags = 169;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[60];
+    double coefficient;
+    uint8_t flags;
+} vawolBk4_ctx_t;
+
+void init_ctx(vawolBk4_ctx_t *ctx) {
+    ctx->id = 9813;
+    ctx->coefficient = 3.7;
+    ctx->flags = 243;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[35];
+    double coefficient;
+    uint8_t flags;
+} oQRaXczj_ctx_t;
+
+void init_ctx(oQRaXczj_ctx_t *ctx) {
+    ctx->id = 8457;
+    ctx->coefficient = 3.4;
+    ctx->flags = 207;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} 4IGLtu9Y_ctx_t;
+
+void init_ctx(4IGLtu9Y_ctx_t *ctx) {
+    ctx->id = 3925;
+    ctx->coefficient = 9.0;
+    ctx->flags = 0;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} azXMPepC_ctx_t;
+
+void init_ctx(azXMPepC_ctx_t *ctx) {
+    ctx->id = 7380;
+    ctx->coefficient = 4.0;
+    ctx->flags = 166;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} B0UH23EL_ctx_t;
+
+void init_ctx(B0UH23EL_ctx_t *ctx) {
+    ctx->id = 2062;
+    ctx->coefficient = 6.3;
+    ctx->flags = 231;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} 6PLtwPYY_ctx_t;
+
+void init_ctx(6PLtwPYY_ctx_t *ctx) {
+    ctx->id = 1753;
+    ctx->coefficient = 1.4;
+    ctx->flags = 152;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} z7pYNNfd_ctx_t;
+
+void init_ctx(z7pYNNfd_ctx_t *ctx) {
+    ctx->id = 2342;
+    ctx->coefficient = 4.9;
+    ctx->flags = 224;
+}
+
+int compute_DeCXSDJ(int input) {
+    int result = input * 24;
+    for(int i = 0; i < 4; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} TBPBo7xb_ctx_t;
+
+void init_ctx(TBPBo7xb_ctx_t *ctx) {
+    ctx->id = 7068;
+    ctx->coefficient = 9.8;
+    ctx->flags = 133;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[60];
+    double coefficient;
+    uint8_t flags;
+} M9xLkOAQ_ctx_t;
+
+void init_ctx(M9xLkOAQ_ctx_t *ctx) {
+    ctx->id = 3885;
+    ctx->coefficient = 5.4;
+    ctx->flags = 1;
+}
+
+int compute_iCyhsfl(int input) {
+    int result = input * 57;
+    for(int i = 0; i < 16; i++) result += (i * 1);
+    return result;
+}
+
+int compute_qlVDBtr(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 5; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} nghrCxix_ctx_t;
+
+void init_ctx(nghrCxix_ctx_t *ctx) {
+    ctx->id = 4570;
+    ctx->coefficient = 4.4;
+    ctx->flags = 21;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} rvh5xrNF_ctx_t;
+
+void init_ctx(rvh5xrNF_ctx_t *ctx) {
+    ctx->id = 6861;
+    ctx->coefficient = 3.3;
+    ctx->flags = 102;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} hkmiRu8U_ctx_t;
+
+void init_ctx(hkmiRu8U_ctx_t *ctx) {
+    ctx->id = 3562;
+    ctx->coefficient = 3.5;
+    ctx->flags = 233;
+}
+
+int compute_vlI3zJz(int input) {
+    int result = input * 60;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[46];
+    double coefficient;
+    uint8_t flags;
+} 9qil5znU_ctx_t;
+
+void init_ctx(9qil5znU_ctx_t *ctx) {
+    ctx->id = 4981;
+    ctx->coefficient = 9.9;
+    ctx->flags = 126;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} U81W9NYe_ctx_t;
+
+void init_ctx(U81W9NYe_ctx_t *ctx) {
+    ctx->id = 2418;
+    ctx->coefficient = 9.4;
+    ctx->flags = 176;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} LWXI1PgD_ctx_t;
+
+void init_ctx(LWXI1PgD_ctx_t *ctx) {
+    ctx->id = 6114;
+    ctx->coefficient = 8.4;
+    ctx->flags = 185;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} xpJH0AO5_ctx_t;
+
+void init_ctx(xpJH0AO5_ctx_t *ctx) {
+    ctx->id = 6301;
+    ctx->coefficient = 8.7;
+    ctx->flags = 53;
+}
+
+int compute_Pilnbu7(int input) {
+    int result = input * 2;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} Imhxqj5n_ctx_t;
+
+void init_ctx(Imhxqj5n_ctx_t *ctx) {
+    ctx->id = 7613;
+    ctx->coefficient = 9.6;
+    ctx->flags = 136;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} 9VrQs20i_ctx_t;
+
+void init_ctx(9VrQs20i_ctx_t *ctx) {
+    ctx->id = 9026;
+    ctx->coefficient = 8.9;
+    ctx->flags = 193;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[48];
+    double coefficient;
+    uint8_t flags;
+} QIzIE4dm_ctx_t;
+
+void init_ctx(QIzIE4dm_ctx_t *ctx) {
+    ctx->id = 7605;
+    ctx->coefficient = 8.1;
+    ctx->flags = 182;
+}
+
+int compute_rASz2zY(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 16; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} cniuQV6A_ctx_t;
+
+void init_ctx(cniuQV6A_ctx_t *ctx) {
+    ctx->id = 8949;
+    ctx->coefficient = 10.0;
+    ctx->flags = 199;
+}
+
+int compute_k0kHRzQ(int input) {
+    int result = input * 20;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+int compute_fQ6LzvJ(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} OVYMh4gR_ctx_t;
+
+void init_ctx(OVYMh4gR_ctx_t *ctx) {
+    ctx->id = 1497;
+    ctx->coefficient = 4.5;
+    ctx->flags = 199;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} fXQhBgKS_ctx_t;
+
+void init_ctx(fXQhBgKS_ctx_t *ctx) {
+    ctx->id = 4643;
+    ctx->coefficient = 0.6;
+    ctx->flags = 201;
+}
+
+int compute_6AkNrj8(int input) {
+    int result = input * 2;
+    for(int i = 0; i < 13; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} kRndMRCx_ctx_t;
+
+void init_ctx(kRndMRCx_ctx_t *ctx) {
+    ctx->id = 4850;
+    ctx->coefficient = 6.1;
+    ctx->flags = 23;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} fVU5H7ze_ctx_t;
+
+void init_ctx(fVU5H7ze_ctx_t *ctx) {
+    ctx->id = 3960;
+    ctx->coefficient = 4.8;
+    ctx->flags = 24;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} pTlG7gfL_ctx_t;
+
+void init_ctx(pTlG7gfL_ctx_t *ctx) {
+    ctx->id = 6331;
+    ctx->coefficient = 6.9;
+    ctx->flags = 80;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} PanvQRF7_ctx_t;
+
+void init_ctx(PanvQRF7_ctx_t *ctx) {
+    ctx->id = 6430;
+    ctx->coefficient = 9.0;
+    ctx->flags = 200;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[35];
+    double coefficient;
+    uint8_t flags;
+} k7BsKYIX_ctx_t;
+
+void init_ctx(k7BsKYIX_ctx_t *ctx) {
+    ctx->id = 7212;
+    ctx->coefficient = 1.1;
+    ctx->flags = 165;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} cnaGXhLc_ctx_t;
+
+void init_ctx(cnaGXhLc_ctx_t *ctx) {
+    ctx->id = 6509;
+    ctx->coefficient = 5.0;
+    ctx->flags = 229;
+}
+
+int compute_Pt81nnT(int input) {
+    int result = input * 46;
+    for(int i = 0; i < 7; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} 90UPTz65_ctx_t;
+
+void init_ctx(90UPTz65_ctx_t *ctx) {
+    ctx->id = 6736;
+    ctx->coefficient = 0.9;
+    ctx->flags = 175;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} JrKhmHt4_ctx_t;
+
+void init_ctx(JrKhmHt4_ctx_t *ctx) {
+    ctx->id = 4013;
+    ctx->coefficient = 7.3;
+    ctx->flags = 179;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[42];
+    double coefficient;
+    uint8_t flags;
+} oY2CJQ2X_ctx_t;
+
+void init_ctx(oY2CJQ2X_ctx_t *ctx) {
+    ctx->id = 2530;
+    ctx->coefficient = 8.6;
+    ctx->flags = 40;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} rXHwH8oF_ctx_t;
+
+void init_ctx(rXHwH8oF_ctx_t *ctx) {
+    ctx->id = 7545;
+    ctx->coefficient = 5.7;
+    ctx->flags = 218;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[57];
+    double coefficient;
+    uint8_t flags;
+} UQtAGDic_ctx_t;
+
+void init_ctx(UQtAGDic_ctx_t *ctx) {
+    ctx->id = 8860;
+    ctx->coefficient = 6.3;
+    ctx->flags = 27;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} xdwyJREw_ctx_t;
+
+void init_ctx(xdwyJREw_ctx_t *ctx) {
+    ctx->id = 4117;
+    ctx->coefficient = 5.3;
+    ctx->flags = 46;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} Fyh7v7QZ_ctx_t;
+
+void init_ctx(Fyh7v7QZ_ctx_t *ctx) {
+    ctx->id = 8618;
+    ctx->coefficient = 6.1;
+    ctx->flags = 69;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} qYYVTHYx_ctx_t;
+
+void init_ctx(qYYVTHYx_ctx_t *ctx) {
+    ctx->id = 9918;
+    ctx->coefficient = 8.4;
+    ctx->flags = 154;
+}
+
+int compute_1PiwznQ(int input) {
+    int result = input * 31;
+    for(int i = 0; i < 13; i++) result += (i * 2);
+    return result;
+}
+
+int compute_g2u2ymQ(int input) {
+    int result = input * 37;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} 0G0TkOY4_ctx_t;
+
+void init_ctx(0G0TkOY4_ctx_t *ctx) {
+    ctx->id = 6874;
+    ctx->coefficient = 9.4;
+    ctx->flags = 160;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} qjOdq1OU_ctx_t;
+
+void init_ctx(qjOdq1OU_ctx_t *ctx) {
+    ctx->id = 9464;
+    ctx->coefficient = 1.0;
+    ctx->flags = 104;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} Gc3wZvcS_ctx_t;
+
+void init_ctx(Gc3wZvcS_ctx_t *ctx) {
+    ctx->id = 2444;
+    ctx->coefficient = 4.5;
+    ctx->flags = 220;
+}
+
+int compute_6zPOgIp(int input) {
+    int result = input * 28;
+    for(int i = 0; i < 14; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} vkFH350R_ctx_t;
+
+void init_ctx(vkFH350R_ctx_t *ctx) {
+    ctx->id = 6129;
+    ctx->coefficient = 1.5;
+    ctx->flags = 1;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} IWEsdxeQ_ctx_t;
+
+void init_ctx(IWEsdxeQ_ctx_t *ctx) {
+    ctx->id = 7323;
+    ctx->coefficient = 0.2;
+    ctx->flags = 57;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[95];
+    double coefficient;
+    uint8_t flags;
+} 0PyVAtHg_ctx_t;
+
+void init_ctx(0PyVAtHg_ctx_t *ctx) {
+    ctx->id = 3768;
+    ctx->coefficient = 8.1;
+    ctx->flags = 174;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} N2kIJdQG_ctx_t;
+
+void init_ctx(N2kIJdQG_ctx_t *ctx) {
+    ctx->id = 8748;
+    ctx->coefficient = 9.9;
+    ctx->flags = 250;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} 1konxgTT_ctx_t;
+
+void init_ctx(1konxgTT_ctx_t *ctx) {
+    ctx->id = 6374;
+    ctx->coefficient = 2.7;
+    ctx->flags = 138;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} yEbF73TI_ctx_t;
+
+void init_ctx(yEbF73TI_ctx_t *ctx) {
+    ctx->id = 4053;
+    ctx->coefficient = 2.5;
+    ctx->flags = 120;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} yYwoYTMv_ctx_t;
+
+void init_ctx(yYwoYTMv_ctx_t *ctx) {
+    ctx->id = 9444;
+    ctx->coefficient = 5.7;
+    ctx->flags = 167;
+}
+
+int compute_kwUIM0y(int input) {
+    int result = input * 29;
+    for(int i = 0; i < 7; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} G13RrTbK_ctx_t;
+
+void init_ctx(G13RrTbK_ctx_t *ctx) {
+    ctx->id = 7184;
+    ctx->coefficient = 4.9;
+    ctx->flags = 18;
+}
+
+int compute_h7b5NJ6(int input) {
+    int result = input * 45;
+    for(int i = 0; i < 8; i++) result += (i * 1);
+    return result;
+}
+
+int compute_0qxnnw1(int input) {
+    int result = input * 18;
+    for(int i = 0; i < 3; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} 8Yh7WU4W_ctx_t;
+
+void init_ctx(8Yh7WU4W_ctx_t *ctx) {
+    ctx->id = 3162;
+    ctx->coefficient = 2.7;
+    ctx->flags = 245;
+}
+
+int compute_5P62FCz(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} 9p6kYtw3_ctx_t;
+
+void init_ctx(9p6kYtw3_ctx_t *ctx) {
+    ctx->id = 8484;
+    ctx->coefficient = 8.6;
+    ctx->flags = 214;
+}
+
+int compute_Rbs99XQ(int input) {
+    int result = input * 64;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} JQqw3YJU_ctx_t;
+
+void init_ctx(JQqw3YJU_ctx_t *ctx) {
+    ctx->id = 1197;
+    ctx->coefficient = 9.5;
+    ctx->flags = 37;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} 0iK3TceJ_ctx_t;
+
+void init_ctx(0iK3TceJ_ctx_t *ctx) {
+    ctx->id = 6015;
+    ctx->coefficient = 9.1;
+    ctx->flags = 52;
+}
+
+int compute_HdgOqTV(int input) {
+    int result = input * 33;
+    for(int i = 0; i < 3; i++) result += (i * 2);
+    return result;
+}
+
+int compute_9lfQkhP(int input) {
+    int result = input * 28;
+    for(int i = 0; i < 17; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} DUPBwEms_ctx_t;
+
+void init_ctx(DUPBwEms_ctx_t *ctx) {
+    ctx->id = 4048;
+    ctx->coefficient = 9.9;
+    ctx->flags = 248;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} 7ZYdDJ7H_ctx_t;
+
+void init_ctx(7ZYdDJ7H_ctx_t *ctx) {
+    ctx->id = 5724;
+    ctx->coefficient = 9.4;
+    ctx->flags = 206;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} ctoAvRyI_ctx_t;
+
+void init_ctx(ctoAvRyI_ctx_t *ctx) {
+    ctx->id = 1562;
+    ctx->coefficient = 2.7;
+    ctx->flags = 172;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} hRdUHb9A_ctx_t;
+
+void init_ctx(hRdUHb9A_ctx_t *ctx) {
+    ctx->id = 1681;
+    ctx->coefficient = 6.4;
+    ctx->flags = 67;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} CazXuIb2_ctx_t;
+
+void init_ctx(CazXuIb2_ctx_t *ctx) {
+    ctx->id = 3553;
+    ctx->coefficient = 7.5;
+    ctx->flags = 119;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} CTkd5Jab_ctx_t;
+
+void init_ctx(CTkd5Jab_ctx_t *ctx) {
+    ctx->id = 8393;
+    ctx->coefficient = 3.0;
+    ctx->flags = 4;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[37];
+    double coefficient;
+    uint8_t flags;
+} KPsqk6ta_ctx_t;
+
+void init_ctx(KPsqk6ta_ctx_t *ctx) {
+    ctx->id = 3228;
+    ctx->coefficient = 4.2;
+    ctx->flags = 161;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} SbUjwRkT_ctx_t;
+
+void init_ctx(SbUjwRkT_ctx_t *ctx) {
+    ctx->id = 3000;
+    ctx->coefficient = 5.3;
+    ctx->flags = 75;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} fzlYEWnm_ctx_t;
+
+void init_ctx(fzlYEWnm_ctx_t *ctx) {
+    ctx->id = 7379;
+    ctx->coefficient = 2.5;
+    ctx->flags = 69;
+}
+
+int compute_ohbp8yp(int input) {
+    int result = input * 52;
+    for(int i = 0; i < 4; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} trIcUb6x_ctx_t;
+
+void init_ctx(trIcUb6x_ctx_t *ctx) {
+    ctx->id = 6974;
+    ctx->coefficient = 8.8;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} asrGyRjF_ctx_t;
+
+void init_ctx(asrGyRjF_ctx_t *ctx) {
+    ctx->id = 9138;
+    ctx->coefficient = 6.9;
+    ctx->flags = 222;
+}
+
+int compute_P5qUwhX(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+int compute_Ec9G95H(int input) {
+    int result = input * 16;
+    for(int i = 0; i < 3; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} 7CnSIUoF_ctx_t;
+
+void init_ctx(7CnSIUoF_ctx_t *ctx) {
+    ctx->id = 6759;
+    ctx->coefficient = 7.2;
+    ctx->flags = 142;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[36];
+    double coefficient;
+    uint8_t flags;
+} 6a57zFaz_ctx_t;
+
+void init_ctx(6a57zFaz_ctx_t *ctx) {
+    ctx->id = 2985;
+    ctx->coefficient = 4.9;
+    ctx->flags = 170;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[90];
+    double coefficient;
+    uint8_t flags;
+} KZXDUftx_ctx_t;
+
+void init_ctx(KZXDUftx_ctx_t *ctx) {
+    ctx->id = 8758;
+    ctx->coefficient = 8.5;
+    ctx->flags = 8;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} wSARbbz8_ctx_t;
+
+void init_ctx(wSARbbz8_ctx_t *ctx) {
+    ctx->id = 2661;
+    ctx->coefficient = 0.2;
+    ctx->flags = 111;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} DSolQ9Bf_ctx_t;
+
+void init_ctx(DSolQ9Bf_ctx_t *ctx) {
+    ctx->id = 6403;
+    ctx->coefficient = 5.5;
+    ctx->flags = 208;
+}
+
+int compute_JGVeyRT(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 11; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} 12ie0qEa_ctx_t;
+
+void init_ctx(12ie0qEa_ctx_t *ctx) {
+    ctx->id = 7420;
+    ctx->coefficient = 5.9;
+    ctx->flags = 120;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} iKRIXIKj_ctx_t;
+
+void init_ctx(iKRIXIKj_ctx_t *ctx) {
+    ctx->id = 2761;
+    ctx->coefficient = 9.8;
+    ctx->flags = 229;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} LlNAlirK_ctx_t;
+
+void init_ctx(LlNAlirK_ctx_t *ctx) {
+    ctx->id = 3568;
+    ctx->coefficient = 5.1;
+    ctx->flags = 146;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} 6xsnW9Ae_ctx_t;
+
+void init_ctx(6xsnW9Ae_ctx_t *ctx) {
+    ctx->id = 6450;
+    ctx->coefficient = 4.8;
+    ctx->flags = 239;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} x0qpwLY5_ctx_t;
+
+void init_ctx(x0qpwLY5_ctx_t *ctx) {
+    ctx->id = 8640;
+    ctx->coefficient = 0.5;
+    ctx->flags = 161;
+}
+
+int compute_WHKpFUV(int input) {
+    int result = input * 55;
+    for(int i = 0; i < 7; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} MUS4wNw7_ctx_t;
+
+void init_ctx(MUS4wNw7_ctx_t *ctx) {
+    ctx->id = 8307;
+    ctx->coefficient = 8.5;
+    ctx->flags = 217;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} psdMvuHy_ctx_t;
+
+void init_ctx(psdMvuHy_ctx_t *ctx) {
+    ctx->id = 7997;
+    ctx->coefficient = 8.8;
+    ctx->flags = 125;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} rJjplYX3_ctx_t;
+
+void init_ctx(rJjplYX3_ctx_t *ctx) {
+    ctx->id = 2192;
+    ctx->coefficient = 6.4;
+    ctx->flags = 52;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} YVQufiag_ctx_t;
+
+void init_ctx(YVQufiag_ctx_t *ctx) {
+    ctx->id = 7633;
+    ctx->coefficient = 1.5;
+    ctx->flags = 61;
+}
+
+int compute_YGu9Cmy(int input) {
+    int result = input * 41;
+    for(int i = 0; i < 9; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[52];
+    double coefficient;
+    uint8_t flags;
+} 2lrsGy1z_ctx_t;
+
+void init_ctx(2lrsGy1z_ctx_t *ctx) {
+    ctx->id = 7552;
+    ctx->coefficient = 2.5;
+    ctx->flags = 251;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} u0KQ9CXe_ctx_t;
+
+void init_ctx(u0KQ9CXe_ctx_t *ctx) {
+    ctx->id = 6217;
+    ctx->coefficient = 3.3;
+    ctx->flags = 90;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} PzCIvRWd_ctx_t;
+
+void init_ctx(PzCIvRWd_ctx_t *ctx) {
+    ctx->id = 4738;
+    ctx->coefficient = 6.7;
+    ctx->flags = 55;
+}
+
+int compute_c4vgAxu(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 9; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[37];
+    double coefficient;
+    uint8_t flags;
+} 2czpglwp_ctx_t;
+
+void init_ctx(2czpglwp_ctx_t *ctx) {
+    ctx->id = 8124;
+    ctx->coefficient = 1.3;
+    ctx->flags = 58;
+}
+
+int compute_9oHTVco(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 3; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[92];
+    double coefficient;
+    uint8_t flags;
+} sFULkV6v_ctx_t;
+
+void init_ctx(sFULkV6v_ctx_t *ctx) {
+    ctx->id = 1896;
+    ctx->coefficient = 1.3;
+    ctx->flags = 255;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} QfcujKAk_ctx_t;
+
+void init_ctx(QfcujKAk_ctx_t *ctx) {
+    ctx->id = 9091;
+    ctx->coefficient = 3.6;
+    ctx->flags = 28;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} 9jnezGB5_ctx_t;
+
+void init_ctx(9jnezGB5_ctx_t *ctx) {
+    ctx->id = 5663;
+    ctx->coefficient = 3.2;
+    ctx->flags = 235;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[91];
+    double coefficient;
+    uint8_t flags;
+} vEHTZTHl_ctx_t;
+
+void init_ctx(vEHTZTHl_ctx_t *ctx) {
+    ctx->id = 3955;
+    ctx->coefficient = 6.5;
+    ctx->flags = 141;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} 89SngeQe_ctx_t;
+
+void init_ctx(89SngeQe_ctx_t *ctx) {
+    ctx->id = 6823;
+    ctx->coefficient = 7.6;
+    ctx->flags = 144;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} VQjLQWTD_ctx_t;
+
+void init_ctx(VQjLQWTD_ctx_t *ctx) {
+    ctx->id = 4420;
+    ctx->coefficient = 2.4;
+    ctx->flags = 28;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} JeuMXZe7_ctx_t;
+
+void init_ctx(JeuMXZe7_ctx_t *ctx) {
+    ctx->id = 1561;
+    ctx->coefficient = 2.2;
+    ctx->flags = 107;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} tjjKj5mQ_ctx_t;
+
+void init_ctx(tjjKj5mQ_ctx_t *ctx) {
+    ctx->id = 3741;
+    ctx->coefficient = 4.9;
+    ctx->flags = 175;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} O67CKRZW_ctx_t;
+
+void init_ctx(O67CKRZW_ctx_t *ctx) {
+    ctx->id = 6049;
+    ctx->coefficient = 3.2;
+    ctx->flags = 179;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} HxdDKOvm_ctx_t;
+
+void init_ctx(HxdDKOvm_ctx_t *ctx) {
+    ctx->id = 7680;
+    ctx->coefficient = 2.2;
+    ctx->flags = 158;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} JcaFVWZY_ctx_t;
+
+void init_ctx(JcaFVWZY_ctx_t *ctx) {
+    ctx->id = 4149;
+    ctx->coefficient = 1.0;
+    ctx->flags = 75;
+}
+
+int compute_Wl5VPQa(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} Net528xJ_ctx_t;
+
+void init_ctx(Net528xJ_ctx_t *ctx) {
+    ctx->id = 8614;
+    ctx->coefficient = 3.4;
+    ctx->flags = 177;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} g7hLmnZ4_ctx_t;
+
+void init_ctx(g7hLmnZ4_ctx_t *ctx) {
+    ctx->id = 1221;
+    ctx->coefficient = 4.8;
+    ctx->flags = 105;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[95];
+    double coefficient;
+    uint8_t flags;
+} w5KdVG9T_ctx_t;
+
+void init_ctx(w5KdVG9T_ctx_t *ctx) {
+    ctx->id = 9798;
+    ctx->coefficient = 3.7;
+    ctx->flags = 197;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} glR410SQ_ctx_t;
+
+void init_ctx(glR410SQ_ctx_t *ctx) {
+    ctx->id = 7471;
+    ctx->coefficient = 1.1;
+    ctx->flags = 158;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} LyOez7fS_ctx_t;
+
+void init_ctx(LyOez7fS_ctx_t *ctx) {
+    ctx->id = 1301;
+    ctx->coefficient = 4.3;
+    ctx->flags = 209;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} QyiY2Kq1_ctx_t;
+
+void init_ctx(QyiY2Kq1_ctx_t *ctx) {
+    ctx->id = 5000;
+    ctx->coefficient = 9.6;
+    ctx->flags = 227;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[58];
+    double coefficient;
+    uint8_t flags;
+} n9ivoHjY_ctx_t;
+
+void init_ctx(n9ivoHjY_ctx_t *ctx) {
+    ctx->id = 7244;
+    ctx->coefficient = 9.8;
+    ctx->flags = 49;
+}
+
+int compute_JW3xoEP(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 10; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[47];
+    double coefficient;
+    uint8_t flags;
+} gkoSLXFv_ctx_t;
+
+void init_ctx(gkoSLXFv_ctx_t *ctx) {
+    ctx->id = 2970;
+    ctx->coefficient = 4.2;
+    ctx->flags = 167;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} EDn8KEoQ_ctx_t;
+
+void init_ctx(EDn8KEoQ_ctx_t *ctx) {
+    ctx->id = 2232;
+    ctx->coefficient = 4.7;
+    ctx->flags = 252;
+}
+
+int compute_c1OgMLD(int input) {
+    int result = input * 29;
+    for(int i = 0; i < 8; i++) result += (i * 4);
+    return result;
+}
+
+int compute_aHOnWQy(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 5; i++) result += (i * 5);
+    return result;
+}
+
+int compute_l8WkLnP(int input) {
+    int result = input * 63;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} CqglhpG8_ctx_t;
+
+void init_ctx(CqglhpG8_ctx_t *ctx) {
+    ctx->id = 9121;
+    ctx->coefficient = 6.4;
+    ctx->flags = 48;
+}
+
+int compute_xtm3G5N(int input) {
+    int result = input * 62;
+    for(int i = 0; i < 18; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} WObqperz_ctx_t;
+
+void init_ctx(WObqperz_ctx_t *ctx) {
+    ctx->id = 5852;
+    ctx->coefficient = 6.5;
+    ctx->flags = 20;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} xzTT9jyW_ctx_t;
+
+void init_ctx(xzTT9jyW_ctx_t *ctx) {
+    ctx->id = 1626;
+    ctx->coefficient = 7.1;
+    ctx->flags = 92;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} Q6Usa5rd_ctx_t;
+
+void init_ctx(Q6Usa5rd_ctx_t *ctx) {
+    ctx->id = 5784;
+    ctx->coefficient = 5.4;
+    ctx->flags = 97;
+}
+
+int compute_UATMMOq(int input) {
+    int result = input * 5;
+    for(int i = 0; i < 6; i++) result += (i * 4);
+    return result;
+}
+
+int compute_nE7qpdR(int input) {
+    int result = input * 46;
+    for(int i = 0; i < 9; i++) result += (i * 2);
+    return result;
+}
+
+int compute_1ztJWBe(int input) {
+    int result = input * 17;
+    for(int i = 0; i < 3; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[51];
+    double coefficient;
+    uint8_t flags;
+} HSg0dQcx_ctx_t;
+
+void init_ctx(HSg0dQcx_ctx_t *ctx) {
+    ctx->id = 8819;
+    ctx->coefficient = 1.3;
+    ctx->flags = 225;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} AXhbjuG4_ctx_t;
+
+void init_ctx(AXhbjuG4_ctx_t *ctx) {
+    ctx->id = 2318;
+    ctx->coefficient = 2.4;
+    ctx->flags = 23;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[81];
+    double coefficient;
+    uint8_t flags;
+} ulbYLtEq_ctx_t;
+
+void init_ctx(ulbYLtEq_ctx_t *ctx) {
+    ctx->id = 2925;
+    ctx->coefficient = 8.2;
+    ctx->flags = 83;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} L4jOXhu3_ctx_t;
+
+void init_ctx(L4jOXhu3_ctx_t *ctx) {
+    ctx->id = 9084;
+    ctx->coefficient = 4.6;
+    ctx->flags = 17;
+}
+
+int compute_i9Vvj78(int input) {
+    int result = input * 14;
+    for(int i = 0; i < 4; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[41];
+    double coefficient;
+    uint8_t flags;
+} qda9Ep73_ctx_t;
+
+void init_ctx(qda9Ep73_ctx_t *ctx) {
+    ctx->id = 8827;
+    ctx->coefficient = 4.3;
+    ctx->flags = 101;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} 5r5PLzos_ctx_t;
+
+void init_ctx(5r5PLzos_ctx_t *ctx) {
+    ctx->id = 6804;
+    ctx->coefficient = 6.5;
+    ctx->flags = 74;
+}
+
+int compute_2EmDRtc(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 18; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} YkYLNMUI_ctx_t;
+
+void init_ctx(YkYLNMUI_ctx_t *ctx) {
+    ctx->id = 3185;
+    ctx->coefficient = 8.0;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[32];
+    double coefficient;
+    uint8_t flags;
+} NobkApgi_ctx_t;
+
+void init_ctx(NobkApgi_ctx_t *ctx) {
+    ctx->id = 8770;
+    ctx->coefficient = 9.7;
+    ctx->flags = 178;
+}
+
+int compute_g8hIq3t(int input) {
+    int result = input * 67;
+    for(int i = 0; i < 15; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} CTLDeOQs_ctx_t;
+
+void init_ctx(CTLDeOQs_ctx_t *ctx) {
+    ctx->id = 9205;
+    ctx->coefficient = 1.4;
+    ctx->flags = 42;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[45];
+    double coefficient;
+    uint8_t flags;
+} E3SQyTXH_ctx_t;
+
+void init_ctx(E3SQyTXH_ctx_t *ctx) {
+    ctx->id = 6807;
+    ctx->coefficient = 7.6;
+    ctx->flags = 91;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[50];
+    double coefficient;
+    uint8_t flags;
+} jjtyqKnc_ctx_t;
+
+void init_ctx(jjtyqKnc_ctx_t *ctx) {
+    ctx->id = 8416;
+    ctx->coefficient = 3.0;
+    ctx->flags = 156;
+}
+
+int compute_0gSiTnS(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 9; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[41];
+    double coefficient;
+    uint8_t flags;
+} wxD7KmXO_ctx_t;
+
+void init_ctx(wxD7KmXO_ctx_t *ctx) {
+    ctx->id = 6610;
+    ctx->coefficient = 2.6;
+    ctx->flags = 58;
+}
+
+int compute_QNN0MUc(int input) {
+    int result = input * 52;
+    for(int i = 0; i < 6; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} Cyk5KZ1e_ctx_t;
+
+void init_ctx(Cyk5KZ1e_ctx_t *ctx) {
+    ctx->id = 5961;
+    ctx->coefficient = 6.5;
+    ctx->flags = 254;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} INq53GnB_ctx_t;
+
+void init_ctx(INq53GnB_ctx_t *ctx) {
+    ctx->id = 5080;
+    ctx->coefficient = 9.5;
+    ctx->flags = 177;
+}
+
+int compute_euZgKaE(int input) {
+    int result = input * 35;
+    for(int i = 0; i < 7; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[88];
+    double coefficient;
+    uint8_t flags;
+} N4GNS44Q_ctx_t;
+
+void init_ctx(N4GNS44Q_ctx_t *ctx) {
+    ctx->id = 6242;
+    ctx->coefficient = 0.2;
+    ctx->flags = 47;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} Eo1Q419i_ctx_t;
+
+void init_ctx(Eo1Q419i_ctx_t *ctx) {
+    ctx->id = 5092;
+    ctx->coefficient = 5.4;
+    ctx->flags = 249;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[43];
+    double coefficient;
+    uint8_t flags;
+} qPsE727h_ctx_t;
+
+void init_ctx(qPsE727h_ctx_t *ctx) {
+    ctx->id = 7046;
+    ctx->coefficient = 3.4;
+    ctx->flags = 96;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[63];
+    double coefficient;
+    uint8_t flags;
+} 5CGavVCt_ctx_t;
+
+void init_ctx(5CGavVCt_ctx_t *ctx) {
+    ctx->id = 1709;
+    ctx->coefficient = 4.5;
+    ctx->flags = 148;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} cIczHN50_ctx_t;
+
+void init_ctx(cIczHN50_ctx_t *ctx) {
+    ctx->id = 1056;
+    ctx->coefficient = 9.7;
+    ctx->flags = 90;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} czHRzV0F_ctx_t;
+
+void init_ctx(czHRzV0F_ctx_t *ctx) {
+    ctx->id = 1443;
+    ctx->coefficient = 4.0;
+    ctx->flags = 61;
+}
+
+int compute_6r1RE7x(int input) {
+    int result = input * 51;
+    for(int i = 0; i < 11; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} 29j6EAWV_ctx_t;
+
+void init_ctx(29j6EAWV_ctx_t *ctx) {
+    ctx->id = 5004;
+    ctx->coefficient = 4.0;
+    ctx->flags = 124;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} PblfVgA9_ctx_t;
+
+void init_ctx(PblfVgA9_ctx_t *ctx) {
+    ctx->id = 5646;
+    ctx->coefficient = 2.7;
+    ctx->flags = 146;
+}
+
+int compute_R2KKgVY(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 10; i++) result += (i * 5);
+    return result;
+}
+
+int compute_gopb59W(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 15; i++) result += (i * 1);
+    return result;
+}
+
+int compute_rHvo8R7(int input) {
+    int result = input * 15;
+    for(int i = 0; i < 6; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[96];
+    double coefficient;
+    uint8_t flags;
+} uHB67gUY_ctx_t;
+
+void init_ctx(uHB67gUY_ctx_t *ctx) {
+    ctx->id = 5944;
+    ctx->coefficient = 1.9;
+    ctx->flags = 253;
+}
+
+int compute_EeAbTAI(int input) {
+    int result = input * 54;
+    for(int i = 0; i < 5; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[94];
+    double coefficient;
+    uint8_t flags;
+} CSQvhknd_ctx_t;
+
+void init_ctx(CSQvhknd_ctx_t *ctx) {
+    ctx->id = 9060;
+    ctx->coefficient = 9.8;
+    ctx->flags = 246;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} R3RzI2KI_ctx_t;
+
+void init_ctx(R3RzI2KI_ctx_t *ctx) {
+    ctx->id = 7074;
+    ctx->coefficient = 4.9;
+    ctx->flags = 230;
+}
+
+int compute_NNz2lkz(int input) {
+    int result = input * 53;
+    for(int i = 0; i < 6; i++) result += (i * 2);
+    return result;
+}
+
+int compute_6PjjomL(int input) {
+    int result = input * 3;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[86];
+    double coefficient;
+    uint8_t flags;
+} NprUIRur_ctx_t;
+
+void init_ctx(NprUIRur_ctx_t *ctx) {
+    ctx->id = 8964;
+    ctx->coefficient = 9.6;
+    ctx->flags = 221;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[72];
+    double coefficient;
+    uint8_t flags;
+} NsGBpwlR_ctx_t;
+
+void init_ctx(NsGBpwlR_ctx_t *ctx) {
+    ctx->id = 8756;
+    ctx->coefficient = 2.2;
+    ctx->flags = 26;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[85];
+    double coefficient;
+    uint8_t flags;
+} hOrLaKwh_ctx_t;
+
+void init_ctx(hOrLaKwh_ctx_t *ctx) {
+    ctx->id = 8801;
+    ctx->coefficient = 4.4;
+    ctx->flags = 10;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[71];
+    double coefficient;
+    uint8_t flags;
+} 81EX1Alw_ctx_t;
+
+void init_ctx(81EX1Alw_ctx_t *ctx) {
+    ctx->id = 1248;
+    ctx->coefficient = 1.4;
+    ctx->flags = 65;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[73];
+    double coefficient;
+    uint8_t flags;
+} qFidAiuP_ctx_t;
+
+void init_ctx(qFidAiuP_ctx_t *ctx) {
+    ctx->id = 2847;
+    ctx->coefficient = 4.0;
+    ctx->flags = 65;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[33];
+    double coefficient;
+    uint8_t flags;
+} FzOpw8kQ_ctx_t;
+
+void init_ctx(FzOpw8kQ_ctx_t *ctx) {
+    ctx->id = 7666;
+    ctx->coefficient = 0.8;
+    ctx->flags = 97;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} aT50xNRY_ctx_t;
+
+void init_ctx(aT50xNRY_ctx_t *ctx) {
+    ctx->id = 3396;
+    ctx->coefficient = 8.9;
+    ctx->flags = 246;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} gTQpOcOv_ctx_t;
+
+void init_ctx(gTQpOcOv_ctx_t *ctx) {
+    ctx->id = 1571;
+    ctx->coefficient = 5.0;
+    ctx->flags = 213;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} bE1KmvFI_ctx_t;
+
+void init_ctx(bE1KmvFI_ctx_t *ctx) {
+    ctx->id = 4578;
+    ctx->coefficient = 5.9;
+    ctx->flags = 228;
+}
+
+int compute_k6A7Vvw(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 9; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[87];
+    double coefficient;
+    uint8_t flags;
+} ZgB4pcKZ_ctx_t;
+
+void init_ctx(ZgB4pcKZ_ctx_t *ctx) {
+    ctx->id = 3271;
+    ctx->coefficient = 5.4;
+    ctx->flags = 5;
+}
+
+int compute_x5Io4yU(int input) {
+    int result = input * 39;
+    for(int i = 0; i < 14; i++) result += (i * 1);
+    return result;
+}
+
+int compute_4jD34Uq(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 13; i++) result += (i * 5);
+    return result;
+}
+
+int compute_s8xXZHQ(int input) {
+    int result = input * 22;
+    for(int i = 0; i < 12; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[53];
+    double coefficient;
+    uint8_t flags;
+} P3SpOFBJ_ctx_t;
+
+void init_ctx(P3SpOFBJ_ctx_t *ctx) {
+    ctx->id = 8010;
+    ctx->coefficient = 7.4;
+    ctx->flags = 8;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[68];
+    double coefficient;
+    uint8_t flags;
+} ZXZ8WlHp_ctx_t;
+
+void init_ctx(ZXZ8WlHp_ctx_t *ctx) {
+    ctx->id = 4349;
+    ctx->coefficient = 7.5;
+    ctx->flags = 207;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[41];
+    double coefficient;
+    uint8_t flags;
+} Ao8Jp1Nz_ctx_t;
+
+void init_ctx(Ao8Jp1Nz_ctx_t *ctx) {
+    ctx->id = 9748;
+    ctx->coefficient = 0.1;
+    ctx->flags = 28;
+}
+
+int compute_fXZGzpY(int input) {
+    int result = input * 52;
+    for(int i = 0; i < 13; i++) result += (i * 5);
+    return result;
+}
+
+int compute_CXsDmim(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 15; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[67];
+    double coefficient;
+    uint8_t flags;
+} JIBqZger_ctx_t;
+
+void init_ctx(JIBqZger_ctx_t *ctx) {
+    ctx->id = 6053;
+    ctx->coefficient = 1.6;
+    ctx->flags = 240;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[41];
+    double coefficient;
+    uint8_t flags;
+} iOhc5Mum_ctx_t;
+
+void init_ctx(iOhc5Mum_ctx_t *ctx) {
+    ctx->id = 1399;
+    ctx->coefficient = 6.0;
+    ctx->flags = 194;
+}
+
+int compute_C7gLWpR(int input) {
+    int result = input * 30;
+    for(int i = 0; i < 10; i++) result += (i * 1);
+    return result;
+}
+
+int compute_ewpG7YS(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 15; i++) result += (i * 3);
+    return result;
+}
+
+int compute_d8RrRZQ(int input) {
+    int result = input * 8;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} goZfgrgd_ctx_t;
+
+void init_ctx(goZfgrgd_ctx_t *ctx) {
+    ctx->id = 8145;
+    ctx->coefficient = 7.0;
+    ctx->flags = 102;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[65];
+    double coefficient;
+    uint8_t flags;
+} 0ic5a0Fr_ctx_t;
+
+void init_ctx(0ic5a0Fr_ctx_t *ctx) {
+    ctx->id = 3208;
+    ctx->coefficient = 3.8;
+    ctx->flags = 156;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[75];
+    double coefficient;
+    uint8_t flags;
+} u9ex1XXg_ctx_t;
+
+void init_ctx(u9ex1XXg_ctx_t *ctx) {
+    ctx->id = 2856;
+    ctx->coefficient = 0.6;
+    ctx->flags = 141;
+}
+
+int compute_1Ni6umo(int input) {
+    int result = input * 32;
+    for(int i = 0; i < 12; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[92];
+    double coefficient;
+    uint8_t flags;
+} Z7BAZAzZ_ctx_t;
+
+void init_ctx(Z7BAZAzZ_ctx_t *ctx) {
+    ctx->id = 4298;
+    ctx->coefficient = 5.9;
+    ctx->flags = 47;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[62];
+    double coefficient;
+    uint8_t flags;
+} p19UZsqS_ctx_t;
+
+void init_ctx(p19UZsqS_ctx_t *ctx) {
+    ctx->id = 6739;
+    ctx->coefficient = 8.0;
+    ctx->flags = 255;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[89];
+    double coefficient;
+    uint8_t flags;
+} xtp75zst_ctx_t;
+
+void init_ctx(xtp75zst_ctx_t *ctx) {
+    ctx->id = 1075;
+    ctx->coefficient = 8.3;
+    ctx->flags = 102;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} 13V5FOpY_ctx_t;
+
+void init_ctx(13V5FOpY_ctx_t *ctx) {
+    ctx->id = 9413;
+    ctx->coefficient = 4.3;
+    ctx->flags = 4;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} xpekILNt_ctx_t;
+
+void init_ctx(xpekILNt_ctx_t *ctx) {
+    ctx->id = 1349;
+    ctx->coefficient = 1.1;
+    ctx->flags = 112;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} UaktGTA7_ctx_t;
+
+void init_ctx(UaktGTA7_ctx_t *ctx) {
+    ctx->id = 7583;
+    ctx->coefficient = 7.4;
+    ctx->flags = 89;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[48];
+    double coefficient;
+    uint8_t flags;
+} kcqBSIyj_ctx_t;
+
+void init_ctx(kcqBSIyj_ctx_t *ctx) {
+    ctx->id = 9340;
+    ctx->coefficient = 2.3;
+    ctx->flags = 43;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} 0TJEABcY_ctx_t;
+
+void init_ctx(0TJEABcY_ctx_t *ctx) {
+    ctx->id = 4572;
+    ctx->coefficient = 1.4;
+    ctx->flags = 8;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} Gt9bMiMl_ctx_t;
+
+void init_ctx(Gt9bMiMl_ctx_t *ctx) {
+    ctx->id = 1023;
+    ctx->coefficient = 5.2;
+    ctx->flags = 102;
+}
+
+int compute_OYuGxF9(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 13; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[46];
+    double coefficient;
+    uint8_t flags;
+} azAZclVf_ctx_t;
+
+void init_ctx(azAZclVf_ctx_t *ctx) {
+    ctx->id = 6122;
+    ctx->coefficient = 0.4;
+    ctx->flags = 143;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[34];
+    double coefficient;
+    uint8_t flags;
+} 2G6rM2sQ_ctx_t;
+
+void init_ctx(2G6rM2sQ_ctx_t *ctx) {
+    ctx->id = 6199;
+    ctx->coefficient = 3.3;
+    ctx->flags = 234;
+}
+
+int compute_Jl08aTN(int input) {
+    int result = input * 58;
+    for(int i = 0; i < 11; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} D1EydLIk_ctx_t;
+
+void init_ctx(D1EydLIk_ctx_t *ctx) {
+    ctx->id = 2821;
+    ctx->coefficient = 0.9;
+    ctx->flags = 85;
+}
+
+int compute_XNQaMlO(int input) {
+    int result = input * 64;
+    for(int i = 0; i < 18; i++) result += (i * 1);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[64];
+    double coefficient;
+    uint8_t flags;
+} sHnH50OL_ctx_t;
+
+void init_ctx(sHnH50OL_ctx_t *ctx) {
+    ctx->id = 8843;
+    ctx->coefficient = 1.7;
+    ctx->flags = 248;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[84];
+    double coefficient;
+    uint8_t flags;
+} L6Ac2ahO_ctx_t;
+
+void init_ctx(L6Ac2ahO_ctx_t *ctx) {
+    ctx->id = 2759;
+    ctx->coefficient = 4.3;
+    ctx->flags = 168;
+}
+
+int compute_TXhbiqW(int input) {
+    int result = input * 58;
+    for(int i = 0; i < 11; i++) result += (i * 2);
+    return result;
+}
+
+int compute_fmaH6Cy(int input) {
+    int result = input * 65;
+    for(int i = 0; i < 14; i++) result += (i * 5);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[56];
+    double coefficient;
+    uint8_t flags;
+} qmJLSXaj_ctx_t;
+
+void init_ctx(qmJLSXaj_ctx_t *ctx) {
+    ctx->id = 5110;
+    ctx->coefficient = 3.0;
+    ctx->flags = 194;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[79];
+    double coefficient;
+    uint8_t flags;
+} Z7Ix4jxS_ctx_t;
+
+void init_ctx(Z7Ix4jxS_ctx_t *ctx) {
+    ctx->id = 5730;
+    ctx->coefficient = 5.5;
+    ctx->flags = 102;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[78];
+    double coefficient;
+    uint8_t flags;
+} vccDyj6Z_ctx_t;
+
+void init_ctx(vccDyj6Z_ctx_t *ctx) {
+    ctx->id = 3889;
+    ctx->coefficient = 2.0;
+    ctx->flags = 169;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[77];
+    double coefficient;
+    uint8_t flags;
+} XSCV26FM_ctx_t;
+
+void init_ctx(XSCV26FM_ctx_t *ctx) {
+    ctx->id = 3172;
+    ctx->coefficient = 8.9;
+    ctx->flags = 67;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} f3aImqKt_ctx_t;
+
+void init_ctx(f3aImqKt_ctx_t *ctx) {
+    ctx->id = 7023;
+    ctx->coefficient = 5.4;
+    ctx->flags = 64;
+}
+
+int compute_48cWWhe(int input) {
+    int result = input * 54;
+    for(int i = 0; i < 4; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[74];
+    double coefficient;
+    uint8_t flags;
+} fYSMUODo_ctx_t;
+
+void init_ctx(fYSMUODo_ctx_t *ctx) {
+    ctx->id = 9170;
+    ctx->coefficient = 4.9;
+    ctx->flags = 221;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[54];
+    double coefficient;
+    uint8_t flags;
+} wxYSml4o_ctx_t;
+
+void init_ctx(wxYSml4o_ctx_t *ctx) {
+    ctx->id = 6789;
+    ctx->coefficient = 3.6;
+    ctx->flags = 37;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[59];
+    double coefficient;
+    uint8_t flags;
+} RFs2voVZ_ctx_t;
+
+void init_ctx(RFs2voVZ_ctx_t *ctx) {
+    ctx->id = 3284;
+    ctx->coefficient = 5.9;
+    ctx->flags = 216;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[40];
+    double coefficient;
+    uint8_t flags;
+} J0zHsrPk_ctx_t;
+
+void init_ctx(J0zHsrPk_ctx_t *ctx) {
+    ctx->id = 2106;
+    ctx->coefficient = 9.4;
+    ctx->flags = 253;
+}
+
+int compute_gz5rl8Y(int input) {
+    int result = input * 17;
+    for(int i = 0; i < 13; i++) result += (i * 2);
+    return result;
+}
+
+int compute_1pHrAnM(int input) {
+    int result = input * 70;
+    for(int i = 0; i < 9; i++) result += (i * 4);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[61];
+    double coefficient;
+    uint8_t flags;
+} xQxOJE0S_ctx_t;
+
+void init_ctx(xQxOJE0S_ctx_t *ctx) {
+    ctx->id = 5650;
+    ctx->coefficient = 0.7;
+    ctx->flags = 54;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} tEKmqQuG_ctx_t;
+
+void init_ctx(tEKmqQuG_ctx_t *ctx) {
+    ctx->id = 5256;
+    ctx->coefficient = 8.0;
+    ctx->flags = 58;
+}
+
+int compute_UiUvABw(int input) {
+    int result = input * 64;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[49];
+    double coefficient;
+    uint8_t flags;
+} bppF16Ot_ctx_t;
+
+void init_ctx(bppF16Ot_ctx_t *ctx) {
+    ctx->id = 3227;
+    ctx->coefficient = 2.4;
+    ctx->flags = 140;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[39];
+    double coefficient;
+    uint8_t flags;
+} QYFZBs36_ctx_t;
+
+void init_ctx(QYFZBs36_ctx_t *ctx) {
+    ctx->id = 1205;
+    ctx->coefficient = 2.6;
+    ctx->flags = 137;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[44];
+    double coefficient;
+    uint8_t flags;
+} Z88W1l8K_ctx_t;
+
+void init_ctx(Z88W1l8K_ctx_t *ctx) {
+    ctx->id = 1259;
+    ctx->coefficient = 4.0;
+    ctx->flags = 253;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[38];
+    double coefficient;
+    uint8_t flags;
+} 9GldhjAi_ctx_t;
+
+void init_ctx(9GldhjAi_ctx_t *ctx) {
+    ctx->id = 5197;
+    ctx->coefficient = 7.6;
+    ctx->flags = 41;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[33];
+    double coefficient;
+    uint8_t flags;
+} 8aor6uCS_ctx_t;
+
+void init_ctx(8aor6uCS_ctx_t *ctx) {
+    ctx->id = 8666;
+    ctx->coefficient = 9.4;
+    ctx->flags = 68;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} 0WPNGYuh_ctx_t;
+
+void init_ctx(0WPNGYuh_ctx_t *ctx) {
+    ctx->id = 1051;
+    ctx->coefficient = 0.6;
+    ctx->flags = 13;
+}
+
+int compute_IzxQixX(int input) {
+    int result = input * 67;
+    for(int i = 0; i < 15; i++) result += (i * 2);
+    return result;
+}
+
+int compute_c7UEdlg(int input) {
+    int result = input * 25;
+    for(int i = 0; i < 18; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[69];
+    double coefficient;
+    uint8_t flags;
+} 70k7kdBs_ctx_t;
+
+void init_ctx(70k7kdBs_ctx_t *ctx) {
+    ctx->id = 2828;
+    ctx->coefficient = 8.6;
+    ctx->flags = 242;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[76];
+    double coefficient;
+    uint8_t flags;
+} FnvLLQjk_ctx_t;
+
+void init_ctx(FnvLLQjk_ctx_t *ctx) {
+    ctx->id = 5132;
+    ctx->coefficient = 5.2;
+    ctx->flags = 18;
+}
+
+int compute_F9wxyPO(int input) {
+    int result = input * 15;
+    for(int i = 0; i < 12; i++) result += (i * 5);
+    return result;
+}
+
+int compute_joyz5Wm(int input) {
+    int result = input * 47;
+    for(int i = 0; i < 15; i++) result += (i * 3);
+    return result;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[83];
+    double coefficient;
+    uint8_t flags;
+} LYqJqeDj_ctx_t;
+
+void init_ctx(LYqJqeDj_ctx_t *ctx) {
+    ctx->id = 2821;
+    ctx->coefficient = 1.6;
+    ctx->flags = 31;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[80];
+    double coefficient;
+    uint8_t flags;
+} zGoNau7Q_ctx_t;
+
+void init_ctx(zGoNau7Q_ctx_t *ctx) {
+    ctx->id = 6407;
+    ctx->coefficient = 4.7;
+    ctx->flags = 242;
+}
+
+typedef struct {
+    uint32_t id;
+    char name[93];
+    double coefficient;
+    uint8_t flags;
+} BUHKgtPF_ctx_t;
+
+void init_ctx(BUHKgtPF_ctx_t *ctx) {
+    ctx->id = 2895;
+    ctx->coefficient = 1.5;
+    ctx->flags = 210;
+}
+
+int compute_QHs0VKa(int input) {
+    int result = input * 19;
+    for(int i = 0; i < 13; i++) result += (i * 4);
+    return result;
+}
+
